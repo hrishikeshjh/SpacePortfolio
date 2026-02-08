@@ -1,0 +1,120 @@
+[
+  {
+    "id": "greenleaf",
+    "title": "GreenLeaf",
+    "icon": "",
+    "iconImage": "https://www.freeiconspng.com/uploads/green-leaf-icon-10.png",
+    "coverImage": "/projects/greenleaf-cover.png",
+    "subtitle": "Plant E-Commerce Platform",
+    "description": "GreenLeaf is a modern e-commerce platform built for plant lovers, combining seamless online shopping with intelligent delivery logistics and personalized plant care guidance. The platform not only enables users to purchase plants effortlessly but also ensures healthier plant ownership through smart recommendations and reminders.",
+    "tech": ["Next.js", "MongoDB", "Node.js", "Express"],
+    "features": [
+      "Smart delivery routing system reducing delivery delays and costs",
+      "Personalized plant care schedules with automated reminders",
+      "Admin dashboard for inventory and order management",
+      "User reviews, ratings, and plant compatibility insights"
+    ],
+    "impact": "Improved delivery efficiency by 40% and enhanced customer retention through personalized post-purchase care.",
+    "liveUrl": "https://greenleaf.vercel.app",
+    "repoUrl": "https://github.com/yourusername/greenleaf"
+  },
+  {
+    "id": "friday",
+    "title": "FRIDAY",
+    "icon": "",
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/826/826118.png",
+    "coverImage": "/projects/friday-cover.png",
+    "subtitle": "Iron Man–Style AI Assistant",
+    "description": "FRIDAY is a voice-controlled AI assistant inspired by JARVIS, designed to automate daily workflows through natural conversations. It integrates productivity tools such as calendars, emails, notes, and navigation, allowing users to manage their digital life hands-free.",
+    "tech": ["Python", "Ollama", "Vosk", "gTTS", "Google APIs"],
+    "features": [
+      "Natural voice interaction with real-time speech recognition",
+      "Calendar scheduling and Gmail management via voice commands",
+      "Automated note-taking and task creation",
+      "Navigation assistance using Google Maps",
+      "Context-aware task execution"
+    ],
+    "impact": "Reduced manual task handling and improved daily productivity through fully voice-driven automation.",
+    "liveUrl": "https://friday-ai-demo.vercel.app",
+    "repoUrl": "https://github.com/yourusername/friday-ai"
+  },
+  {
+    "id": "campus-life",
+    "title": "Campus Life",
+    "icon": "",
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/8074/8074794.png",
+    "coverImage": "/projects/campus-life-cover.png",
+    "subtitle": "Complete Campus Management System",
+    "description": "Campus Life SaaS is an all-in-one digital platform designed to streamline university operations. It centralizes student complaints, events, academic resources, and AI-powered assistance into a single, easy-to-use system for students, faculty, and administrators.",
+    "tech": ["AppSheet", "Google Workspace", "AI Integration"],
+    "features": [
+      "Complaint registration and real-time resolution tracking",
+      "Event creation, announcements, and RSVP management",
+      "Collaborative academic notes and resource sharing",
+      "AI chatbot for instant student support",
+      "Administrative analytics and insights dashboard"
+    ],
+    "impact": "Successfully served 500+ students and faculty, reducing administrative workload and improving campus communication.",
+    "liveUrl": "https://campuslife-demo.app",
+    "repoUrl": ""
+  },
+  {
+    "id": "medi-reach",
+    "title": "MediReach",
+    "icon": "",
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/3304/3304567.png",
+    "coverImage": "/projects/medireach-cover.png",
+    "subtitle": "Digital Health Records Platform",
+    "description": "MediReach is a multilingual digital health records platform built for rural and underserved clinics. It simplifies patient data management while offering chatbot-based assistance to bridge the communication gap between healthcare providers and patients.",
+    "tech": ["React", "Firebase", "NLP", "REST APIs"],
+    "features": [
+      "Secure electronic health record management",
+      "Multilingual chatbot for patient interaction",
+      "Appointment booking and automated reminders",
+      "Prescription tracking and medical history access",
+      "Offline-first support for low-connectivity regions"
+    ],
+    "impact": "Digitized healthcare access for 1,000+ rural patients, improving record accuracy and consultation efficiency.",
+    "liveUrl": "https://medireach-demo.web.app",
+    "repoUrl": "https://github.com/yourusername/medireach"
+  },
+  {
+    "id": "agri-sky",
+    "title": "AgriSky",
+    "icon": "",
+    "coverImage": "/projects/agri-sky-cover.png",
+    "subtitle": "AI-Powered Agriculture Platform",
+    "description": "AgriSky leverages drone imagery and machine learning to help farmers monitor crop health, detect diseases early, and make data-driven agricultural decisions. The platform translates complex data into actionable insights for better yield outcomes.",
+    "tech": ["Python", "TensorFlow", "OpenCV", "React", "MongoDB"],
+    "features": [
+      "Drone-based crop health analysis",
+      "Early disease detection and alert system",
+      "Machine learning–based yield prediction",
+      "Weather-aware farming recommendations",
+      "Interactive field mapping and zone analysis"
+    ],
+    "impact": "Improved yield prediction accuracy by 30% and enabled proactive crop management.",
+    "liveUrl": "https://agrisky-demo.vercel.app",
+    "repoUrl": "https://github.com/yourusername/agri-sky"
+  },
+  {
+    "id": "microplastic",
+    "title": "Microplastic Detection",
+    "icon": "",
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/1435/1435300.png",
+    "coverImage": "/projects/microplastic-cover.png",
+    "subtitle": "ML-Based Environmental Analysis System",
+    "description": "This project is an image-based machine learning system designed to detect and quantify microplastic particles in environmental water samples. It supports researchers with accurate detection, confidence scoring, and detailed analytical reports.",
+    "tech": ["Python", "TensorFlow", "OpenCV", "Flask", "React"],
+    "features": [
+      "High-precision detection of microplastics (10–100μm)",
+      "Confidence scoring for each identified particle",
+      "Batch image processing for large datasets",
+      "Downloadable visual reports for research use",
+      "Web dashboard for monitoring and analysis"
+    ],
+    "impact": "Accelerated environmental research workflows with up to 95% detection accuracy.",
+    "liveUrl": "https://microplastic-ai.vercel.app",
+    "repoUrl": "https://github.com/yourusername/microplastic-detection"
+  }
+]
