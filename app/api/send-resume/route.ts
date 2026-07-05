@@ -60,7 +60,7 @@ export async function POST(request: Request) {
         'Authorization': `Bearer ${apiKey}`,
       },
       body: JSON.stringify({
-        from: 'Hrishikesh Jha <onboarding@resend.dev>', // Default sender for sandbox. Update to custom domain in production.
+        from: 'Hrishikesh Jha <resume@hrishikeshjha.xyz>', // Configured with your verified domain hrishikeshjha.xyz
         to: email,
         subject: `${name}, my spacenaut has arrived!`,
         html: `
