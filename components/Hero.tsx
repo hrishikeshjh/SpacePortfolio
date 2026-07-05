@@ -36,7 +36,7 @@ export default function Hero() {
       >
         {/* Name */}
         <motion.h1
-          className="text-6xl md:text-8xl lg:text-9xl font-bold mb-6 gradient-text"
+          className="text-6xl md:text-8xl lg:text-9xl font-bold mb-6 gradient-text pb-4 leading-[1.1]"
           variants={itemVariants}
         >
           hrishikesh jha.
@@ -47,7 +47,7 @@ export default function Hero() {
           className="text-xl md:text-2xl lg:text-3xl text-white/80 mb-4 font-light"
           variants={itemVariants}
         >
-          full Stack Developer | aiml | robotics | ai systems
+          full stack developer | aiml | robotics | ai systems
         </motion.p>
 
         <motion.p
@@ -62,10 +62,9 @@ export default function Hero() {
           className="flex flex-col sm:flex-row gap-4 justify-center items-center"
           variants={itemVariants}
         >
-          <a href="#projects">
-            <button className="group relative px-8 py-4 bg-white text-black font-semibold rounded-full overflow-hidden transition-all duration-300 hover:scale-105 hoverable">
-              <span className="relative z-10">my projects.</span>
-              <div className="absolute inset-0 bg-gradient-to-r from-purple-500 to-blue-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+          <a href="#resume">
+            <button className="group relative px-8 py-4 bg-white text-black font-semibold rounded-full overflow-hidden transition-all duration-300 hover:scale-105 hoverable cursor-pointer">
+              <span className="relative z-10">my resume.</span>
             </button>
           </a>
 
@@ -74,22 +73,6 @@ export default function Hero() {
               talk to me.
             </button>
           </a>
-        </motion.div>
-
-        {/* Scroll Indicator */}
-        <motion.div
-          className="absolute bottom-12 left-1/2 transform -translate-x-1/2"
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 1.5, duration: 1, repeat: Infinity, repeatType: 'reverse' }}
-        >
-          <div className="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center pt-2">
-            <motion.div
-              className="w-1 h-2 bg-white rounded-full"
-              animate={{ y: [0, 12, 0] }}
-              transition={{ duration: 1.5, repeat: Infinity }}
-            />
-          </div>
         </motion.div>
       </motion.div>
     </section>

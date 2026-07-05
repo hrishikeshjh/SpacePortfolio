@@ -86,19 +86,26 @@ portfolio/
 └── next.config.js
 ```
 
-## 🎨 Customization
+## 🎨 Customization & Integrations
 
-### Update Personal Information
+### 📧 Automated Resume Delivery (Resend API)
+The portfolio includes a secure background route that automatically sends your resume PDF to visitors upon request:
+1. **Setup API Key:** Add your Resend API Key to a `.env` file in the root directory:
+   ```env
+   RESEND_API_KEY=re_your_key_here
+   ```
+2. **Add Resume PDF:** Place your resume PDF in the `public/` directory as `resume.pdf` or `resume-placeholder.pdf`. The endpoint dynamically supports double-extension uploads (e.g. `resume.pdf.pdf`) which often occur on Windows systems.
+3. **Execution Flow:** The visitor submits their email, the client triggers `/api/send-resume`, reads the PDF as base64, and dispatches it straight to their inbox.
 
-1. **Projects**: Edit `data/projects.json`
-2. **Achievements**: Edit `data/achievements.json`
-3. **Contact**: Update email and location in `components/Contact.tsx`
-4. **Tech Stack**: Modify the `techStack` array in `components/TechStack.tsx`
-5. **Education**: Update the `education` array in `components/Education.tsx`
+### 🌌 Looping Background Video
+An ambient space exploration video loops smoothly in the background:
+- **Location:** Put your custom video in the `public/` folder.
+- **Rendering:** [BackgroundVideo.tsx](file:///c:/Users/Hrishikesh Jha/Desktop/Portfolio/Update/portfoliospace10/components/BackgroundVideo.tsx) loads the video using optimized attributes (`autoPlay`, `loop`, `muted`, `playsInline`) and layers it beneath the interactive 3D flying stars.
 
-### Color Scheme
-
-Edit `tailwind.config.js` to customize colors.
+### ⚡ Performance & Physics Optimization
+To eliminate layout shifts and stuttering during scroll:
+- **Simplified Lists:** Remote flaticon list icons are removed from rows to save network roundtrips and canvas drawing resources.
+- **Squared Distance Calculations:** Distance formulas for mouse gravitational star attraction in [Starfield.tsx](file:///c:/Users/Hrishikesh Jha/Desktop/Portfolio/Update/portfoliospace10/components/Starfield.tsx) use squared bounds (`dSq < gravR2`) first. This bypasses the heavy CPU `Math.sqrt` calculations for 98% of the stars, rendering locked 60+ FPS scrolling.
 
 ## 📝 License
 

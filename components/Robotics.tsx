@@ -3,34 +3,62 @@
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
 
-const roboticsProjects = [
+interface RoboticsProject {
+  title: string
+  description: string
+  tech: string[]
+  icon: string
+  iconImage?: string
+}
+
+const roboticsProjects: RoboticsProject[] = [
+  {
+    title: 'knullzone',
+    description:
+      'an advanced robotics platform combining real-time video streaming, ai-assisted navigation, embedded systems, and remote control. built with a modular architecture integrating computer vision and iot.',
+    tech: ['esp32-cam', 'raspberry pi', 'python', 'opencv', 'flask', 'websockets'],
+    icon: '',
+    iconImage: 'https://cdn-icons-png.flaticon.com/512/1048/1048953.png',
+  },
   {
     title: 'agrisky drone',
     description:
-      'an autonomous aerial system built for agricultural intelligence, capable of navigating complex terrain while detecting flora and fauna using real-time computer vision.',
-    tech: ['python', 'opencv', 'tensorflow', 'raspberry pi'],
+      'an autonomous precision agriculture platform utilizing drone-based imagery, computer vision, and ai models to track crop wellness, find dry areas, and identify diseases.',
+    tech: ['python', 'flask', 'opencv', 'tensorflow', 'esp32-cam', 'raspberry pi'],
     icon: '',
+    iconImage: 'https://cdn-icons-png.flaticon.com/512/2909/2909761.png',
   },
   {
-    title: 'perseverance rover',
+    title: 'autonomous rover',
     description:
-      'a ground-based robotic rover focused on precise navigation, obstacle avoidance, and gps-driven path planning in unpredictable environments.',
-    tech: ['esp32', 'l298n', 'ultrasonic sensors', 'raspberry pi'],
+      'a dual-mode explorer rover enabling gamepad remote command alongside lidar/ultrasonic obstacle avoidance and path planning using raspberry pi and microcontrollers.',
+    tech: ['raspberry pi', 'python', 'esp32', 'arduino', 'l298n', 'opencv'],
     icon: '',
+    iconImage: 'https://cdn-icons-png.flaticon.com/512/2972/2972185.png',
   },
   {
-    title: 'control systems',
+    title: 'esp32-cam streaming server',
     description:
-      'low-level embedded motor control systems designed for accuracy, responsiveness, and long-term hardware stability.',
-    tech: ['arduino', 'c++', 'pwm control', 'raspberry pi'],
+      'a lightweight mjpeg streaming server that can operate independently as an access point, providing low-latency wireless camera telemetry for robotics integration.',
+    tech: ['esp32', 'arduino', 'c++'],
     icon: '',
+    iconImage: 'https://cdn-icons-png.flaticon.com/512/1048/1048953.png',
   },
   {
-    title: 'IOT sensor networks',
+    title: 'fire detection system',
     description:
-      'distributed sensor networks enabling real-time data collection, transmission, and analysis across connected environments.',
-    tech: ['esp32', 'mqtt', 'firebase'],
+      'an iot fire safety system utilizing flame sensors and environment data logging to trigger instant hazard detection and alert dashboards over standard protocols.',
+    tech: ['esp32', 'arduino', 'openweather api'],
     icon: '',
+    iconImage: 'https://cdn-icons-png.flaticon.com/512/785/785116.png',
+  },
+  {
+    title: 'smart home automation',
+    description:
+      'an embedded home automation hub integrated with voice assistants through microcontrollers, managing electrical relays, energy usage, and hardware stability.',
+    tech: ['esp32', 'sinric pro', 'arduino'],
+    icon: '',
+    iconImage: 'https://cdn-icons-png.flaticon.com/512/1046/1046857.png',
   },
 ]
 
@@ -39,7 +67,7 @@ export default function Robotics() {
   const isInView = useInView(ref, { once: true, margin: '-100px' })
 
   return (
-    <section ref={ref} className="relative py-40 px-6">
+    <section id="robotics" ref={ref} className="relative py-40 px-6">
       <div className="max-w-6xl mx-auto">
         {/* kicker */}
         <motion.p
@@ -86,11 +114,6 @@ export default function Robotics() {
                 ease: 'easeOut',
               }}
             >
-              {/* icon */}
-              <div className="<w-20 h-20 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-4xl shrink-0">
-                {project.icon}
-              </div>
-
               {/* content */}
               <div className="flex-1">
                 <h3 className="text-2xl md:text-3xl font-semibold text-white mb-3">
@@ -105,7 +128,7 @@ export default function Robotics() {
                   {project.tech.map((tech) => (
                     <span
                       key={tech}
-                      className="px-4 py-2 rounded-full text-sm text-white/80 bg-white/5 border border-white/10"
+                      className="px-4 py-2 rounded-full text-sm text-white/85 bg-white/5 border border-white/10"
                     >
                       {tech}
                     </span>

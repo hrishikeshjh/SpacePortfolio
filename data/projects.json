@@ -1,22 +1,45 @@
 [
   {
-    "id": "greenleaf",
-    "title": "GreenLeaf",
+    "id": "knull-zone",
+    "title": "KnullZone",
     "icon": "",
-    "iconImage": "https://www.freeiconspng.com/uploads/green-leaf-icon-10.png",
-    "coverImage": "/projects/greenleaf-cover.png",
-    "subtitle": "Plant E-Commerce Platform",
-    "description": "GreenLeaf is a modern e-commerce platform built for plant lovers, combining seamless online shopping with intelligent delivery logistics and personalized plant care guidance. The platform not only enables users to purchase plants effortlessly but also ensures healthier plant ownership through smart recommendations and reminders.",
-    "tech": ["Next.js", "MongoDB", "Node.js", "Express"],
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/1048/1048953.png",
+    "coverImage": "/projects/knullzone-cover.png",
+    "subtitle": "AI-Powered Autonomous Robotics Platform",
+    "description": "KnullZone is an advanced robotics platform that combines real-time video streaming, AI-assisted navigation, embedded systems, and remote control into a single modular architecture. Designed as an intelligent exploration robot, it integrates computer vision, wireless communication, and IoT technologies for surveillance, inspection, and autonomous operations.",
+    "tech": ["ESP32-CAM", "Raspberry Pi", "Python", "OpenCV", "Flask", "WebSockets"],
     "features": [
-      "Smart delivery routing system reducing delivery delays and costs",
-      "Personalized plant care schedules with automated reminders",
-      "Admin dashboard for inventory and order management",
-      "User reviews, ratings, and plant compatibility insights"
+      "Live FPV camera streaming with low latency",
+      "Remote robot control over Wi-Fi",
+      "Real-time sensor telemetry",
+      "AI-ready computer vision pipeline",
+      "Modular embedded system architecture",
+      "Expandable autonomous navigation support"
     ],
-    "impact": "Improved delivery efficiency by 40% and enhanced customer retention through personalized post-purchase care.",
-    "liveUrl": "https://greenleaf.vercel.app",
-    "repoUrl": "https://github.com/yourusername/greenleaf"
+    "impact": "Serves as the flagship robotics platform showcasing full-stack integration of AI, embedded systems, networking, and robotics.",
+    "liveUrl": "",
+    "repoUrl": "https://github.com/hrishikeshjh/KnullZone"
+  },
+  {
+    "id": "agri-sky",
+    "title": "AgriSky",
+    "icon": "",
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/2909/2909761.png",
+    "coverImage": "/projects/agri-sky-cover.png",
+    "subtitle": "AI-Powered Precision Agriculture Platform",
+    "description": "AgriSky leverages drone imagery, computer vision, and AI to help farmers monitor crop health, detect diseases, identify dry zones, and generate actionable agricultural insights through an intuitive analytics dashboard.",
+    "tech": ["Python", "Flask", "OpenCV", "TensorFlow", "ESP32-CAM", "Raspberry Pi", "Tailwind CSS"],
+    "features": [
+      "Drone image analysis",
+      "Crop health scoring",
+      "Disease detection",
+      "Dry zone identification",
+      "GPS field mapping",
+      "Downloadable AI reports"
+    ],
+    "impact": "Improves crop monitoring efficiency while enabling data-driven farming decisions.",
+    "liveUrl": "",
+    "repoUrl": "https://github.com/hrishikeshjh/Drone-Agriculture-Monitor"
   },
   {
     "id": "friday",
@@ -25,77 +48,61 @@
     "iconImage": "https://cdn-icons-png.flaticon.com/512/826/826118.png",
     "coverImage": "/projects/friday-cover.png",
     "subtitle": "Iron Man–Style AI Assistant",
-    "description": "FRIDAY is a voice-controlled AI assistant inspired by JARVIS, designed to automate daily workflows through natural conversations. It integrates productivity tools such as calendars, emails, notes, and navigation, allowing users to manage their digital life hands-free.",
-    "tech": ["Python", "Ollama", "Vosk", "gTTS", "Google APIs"],
+    "description": "FRIDAY is a voice-controlled AI assistant inspired by JARVIS that automates everyday workflows using natural conversations, AI reasoning, and productivity integrations.",
+    "tech": ["Python", "Gemini API", "SpeechRecognition", "gTTS", "Google APIs"],
     "features": [
-      "Natural voice interaction with real-time speech recognition",
-      "Calendar scheduling and Gmail management via voice commands",
-      "Automated note-taking and task creation",
-      "Navigation assistance using Google Maps",
-      "Context-aware task execution"
+      "Wake word activation",
+      "Voice conversations",
+      "Gmail integration",
+      "Google Calendar support",
+      "News and weather updates",
+      "System automation"
     ],
-    "impact": "Reduced manual task handling and improved daily productivity through fully voice-driven automation.",
-    "liveUrl": "https://friday-ai-demo.vercel.app",
-    "repoUrl": "https://github.com/yourusername/friday-ai"
-  },
-  {
-    "id": "campus-life",
-    "title": "Campus Life",
-    "icon": "",
-    "iconImage": "https://cdn-icons-png.flaticon.com/512/8074/8074794.png",
-    "coverImage": "/projects/campus-life-cover.png",
-    "subtitle": "Complete Campus Management System",
-    "description": "Campus Life SaaS is an all-in-one digital platform designed to streamline university operations. It centralizes student complaints, events, academic resources, and AI-powered assistance into a single, easy-to-use system for students, faculty, and administrators.",
-    "tech": ["AppSheet", "Google Workspace", "AI Integration"],
-    "features": [
-      "Complaint registration and real-time resolution tracking",
-      "Event creation, announcements, and RSVP management",
-      "Collaborative academic notes and resource sharing",
-      "AI chatbot for instant student support",
-      "Administrative analytics and insights dashboard"
-    ],
-    "impact": "Successfully served 500+ students and faculty, reducing administrative workload and improving campus communication.",
-    "liveUrl": "https://campuslife-demo.app",
+    "impact": "Automates repetitive desktop workflows using natural voice interaction.",
+    "liveUrl": "",
     "repoUrl": ""
   },
   {
-    "id": "medi-reach",
-    "title": "MediReach",
+    "id": "rover",
+    "title": "Autonomous Rover",
     "icon": "",
-    "iconImage": "https://cdn-icons-png.flaticon.com/512/3304/3304567.png",
-    "coverImage": "/projects/medireach-cover.png",
-    "subtitle": "Digital Health Records Platform",
-    "description": "MediReach is a multilingual digital health records platform built for rural and underserved clinics. It simplifies patient data management while offering chatbot-based assistance to bridge the communication gap between healthcare providers and patients.",
-    "tech": ["React", "Firebase", "NLP", "REST APIs"],
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/2972/2972185.png",
+    "coverImage": "/projects/rover-cover.png",
+    "subtitle": "Autonomous Robotics Vehicle",
+    "description": "A dual-mode robotic rover capable of manual gamepad control and autonomous obstacle avoidance using ultrasonic sensing, servo scanning, and Raspberry Pi-based decision making.",
+    "tech": ["Raspberry Pi", "Python", "ESP32", "Arduino", "L298N", "OpenCV"],
     "features": [
-      "Secure electronic health record management",
-      "Multilingual chatbot for patient interaction",
-      "Appointment booking and automated reminders",
-      "Prescription tracking and medical history access",
-      "Offline-first support for low-connectivity regions"
+      "Manual controller mode",
+      "Autonomous navigation",
+      "Obstacle avoidance",
+      "Servo-based scanning",
+      "Bluetooth support",
+      "USB gamepad integration"
     ],
-    "impact": "Digitized healthcare access for 1,000+ rural patients, improving record accuracy and consultation efficiency.",
-    "liveUrl": "https://medireach-demo.web.app",
-    "repoUrl": "https://github.com/yourusername/medireach"
+    "impact": "Demonstrates autonomous robotics with seamless switching between manual and AI-assisted navigation.",
+    "liveUrl": "",
+    "repoUrl": ""
   },
   {
-    "id": "agri-sky",
-    "title": "AgriSky",
+    "id": "soilguard",
+    "title": "SoilGuard",
     "icon": "",
-    "coverImage": "/projects/agri-sky-cover.png",
-    "subtitle": "AI-Powered Agriculture Platform",
-    "description": "AgriSky leverages drone imagery and machine learning to help farmers monitor crop health, detect diseases early, and make data-driven agricultural decisions. The platform translates complex data into actionable insights for better yield outcomes.",
-    "tech": ["Python", "TensorFlow", "OpenCV", "React", "MongoDB"],
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/2909/2909761.png",
+    "coverImage": "/projects/soilguard-cover.png",
+    "subtitle": "AI Soil Health Analysis Platform",
+    "description": "SoilGuard is an AI-powered platform that analyzes soil health using sensor data and predictive analytics to recommend farming strategies and improve crop productivity.",
+    "tech": ["React", "Node.js", "MongoDB", "Python", "IoT"],
     "features": [
-      "Drone-based crop health analysis",
-      "Early disease detection and alert system",
-      "Machine learning–based yield prediction",
-      "Weather-aware farming recommendations",
-      "Interactive field mapping and zone analysis"
+      "NPK analysis",
+      "Moisture monitoring",
+      "Fertility scoring",
+      "Recommendation engine",
+      "Sensor integration",
+      "Interactive dashboard"
     ],
-    "impact": "Improved yield prediction accuracy by 30% and enabled proactive crop management.",
-    "liveUrl": "https://agrisky-demo.vercel.app",
-    "repoUrl": "https://github.com/yourusername/agri-sky"
+    "impact": "Presented at Hult Prize India Nationals as an agriculture-focused startup solution.",
+    "liveUrl": "https://soilguard.shop/",
+    "repoUrl": "https://github.com/hrishikeshjh/soilguardlastrun"
   },
   {
     "id": "microplastic",
@@ -104,17 +111,206 @@
     "iconImage": "https://cdn-icons-png.flaticon.com/512/1435/1435300.png",
     "coverImage": "/projects/microplastic-cover.png",
     "subtitle": "ML-Based Environmental Analysis System",
-    "description": "This project is an image-based machine learning system designed to detect and quantify microplastic particles in environmental water samples. It supports researchers with accurate detection, confidence scoring, and detailed analytical reports.",
-    "tech": ["Python", "TensorFlow", "OpenCV", "Flask", "React"],
+    "description": "An AI-powered image recognition system that detects microplastic particles in microscope images and generates confidence scores and analytical reports.",
+    "tech": ["Python", "TensorFlow", "OpenCV", "Flask"],
     "features": [
-      "High-precision detection of microplastics (10–100μm)",
-      "Confidence scoring for each identified particle",
-      "Batch image processing for large datasets",
-      "Downloadable visual reports for research use",
-      "Web dashboard for monitoring and analysis"
+      "Image classification",
+      "Confidence prediction",
+      "Report generation",
+      "Batch analysis",
+      "Research dashboard"
     ],
-    "impact": "Accelerated environmental research workflows with up to 95% detection accuracy.",
-    "liveUrl": "https://microplastic-ai.vercel.app",
-    "repoUrl": "https://github.com/yourusername/microplastic-detection"
+    "impact": "Accelerates environmental research through automated microplastic detection.",
+    "liveUrl": "",
+    "repoUrl": "https://github.com/hrishikeshjh/SIH-Microplastics"
+  },
+  {
+    "id": "droneagri-analyst",
+    "title": "DroneAgri Analyst",
+    "icon": "",
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/2972/2972185.png",
+    "coverImage": "/projects/droneagri-cover.png",
+    "subtitle": "Agricultural Analytics Dashboard",
+    "description": "A modern analytics dashboard visualizing AI-generated crop insights, drone imagery, and farming recommendations.",
+    "tech": ["React", "Tailwind CSS", "Chart.js", "Python"],
+    "features": [
+      "Interactive analytics",
+      "Drone image visualization",
+      "Crop health reports",
+      "Responsive dashboard"
+    ],
+    "impact": "Transforms complex agricultural AI outputs into intuitive visual insights.",
+    "liveUrl": "",
+    "repoUrl": "https://github.com/hrishikeshjh/droneagri-analystfinal"
+  },
+  {
+    "id": "esp32-cam",
+    "title": "ESP32-CAM Streaming Server",
+    "icon": "",
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/1048/1048953.png",
+    "coverImage": "/projects/esp32cam-cover.png",
+    "subtitle": "Wireless Camera Streaming System",
+    "description": "A lightweight MJPEG streaming server using ESP32-CAM capable of operating independently in Wi-Fi access point mode.",
+    "tech": ["ESP32", "Arduino", "C++"],
+    "features": [
+      "Live MJPEG stream",
+      "Flash control",
+      "AP mode",
+      "OLED integration"
+    ],
+    "impact": "Provides portable wireless video streaming for robotics and IoT projects.",
+    "liveUrl": "",
+    "repoUrl": ""
+  },
+  {
+    "id": "fire-detection",
+    "title": "Fire Detection System",
+    "icon": "",
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/785/785116.png",
+    "coverImage": "/projects/fire-cover.png",
+    "subtitle": "IoT Fire Monitoring Platform",
+    "description": "An ESP32-based smart monitoring system that detects fire hazards and visualizes live environmental information through a web dashboard.",
+    "tech": ["ESP32", "Arduino", "OpenWeather API"],
+    "features": [
+      "Flame detection",
+      "Live monitoring",
+      "Weather integration",
+      "Web dashboard"
+    ],
+    "impact": "Enhances early fire detection using affordable IoT hardware.",
+    "liveUrl": "",
+    "repoUrl": ""
+  },
+  {
+    "id": "smart-home",
+    "title": "Smart Home Automation",
+    "icon": "",
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/1046/1046857.png",
+    "coverImage": "/projects/smarthome-cover.png",
+    "subtitle": "Alexa Controlled IoT System",
+    "description": "An ESP32-based home automation platform integrated with Alexa through Sinric Pro for voice-controlled appliance management.",
+    "tech": ["ESP32", "Sinric Pro", "Arduino"],
+    "features": [
+      "Alexa voice control",
+      "Relay automation",
+      "Wi-Fi connectivity",
+      "Multi-device support"
+    ],
+    "impact": "Simplifies home automation using cloud-based voice commands.",
+    "liveUrl": "",
+    "repoUrl": ""
+  },
+  {
+    "id": "greenleaf",
+    "title": "GreenLeaf",
+    "icon": "",
+    "iconImage": "https://www.freeiconspng.com/uploads/green-leaf-icon-10.png",
+    "coverImage": "/projects/greenleaf-cover.png",
+    "subtitle": "Plant E-Commerce Platform",
+    "description": "A modern e-commerce platform for plant lovers featuring smart shopping, personalized care recommendations, and a clean responsive user experience.",
+    "tech": ["Next.js", "MongoDB", "Node.js", "Express"],
+    "features": [
+      "Plant marketplace",
+      "Admin dashboard",
+      "Plant care reminders",
+      "Inventory management"
+    ],
+    "impact": "Combines e-commerce with smart plant care guidance.",
+    "liveUrl": "https://greenleaf.vercel.app",
+    "repoUrl": ""
+  },
+  {
+    "id": "second-brain",
+    "title": "Second Brain",
+    "icon": "",
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+    "coverImage": "/projects/secondbrain-cover.png",
+    "subtitle": "Personal Productivity Platform",
+    "description": "An intelligent productivity system that centralizes habits, assignments, calendars, gym progress, and personal knowledge into one modern workspace.",
+    "tech": ["Next.js", "React", "Firebase"],
+    "features": [
+      "Calendar sync",
+      "Habit tracking",
+      "Assignment planner",
+      "GitHub-style activity graph"
+    ],
+    "impact": "Creates a unified digital productivity ecosystem.",
+    "liveUrl": "",
+    "repoUrl": ""
+  },
+  {
+    "id": "desktop-pet",
+    "title": "Desktop Pet AI",
+    "icon": "",
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/616/616408.png",
+    "coverImage": "/projects/pet-cover.png",
+    "subtitle": "Interactive AI Desktop Companion",
+    "description": "A desktop companion that reacts intelligently to coding sessions, AI agents, music playback, and system activity through expressive animations.",
+    "tech": ["Electron", "Python", "JavaScript"],
+    "features": [
+      "Interactive desktop animations",
+      "Typing while AI thinks",
+      "Music reactions",
+      "Idle behaviors"
+    ],
+    "impact": "Makes desktop workflows more engaging and interactive.",
+    "liveUrl": "",
+    "repoUrl": ""
+  },
+  {
+    "id": "campus-life",
+    "title": "Campus Life",
+    "icon": "",
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/8074/8074794.png",
+    "coverImage": "/projects/campus-life-cover.png",
+    "subtitle": "Complete Campus Management System",
+    "description": "A centralized SaaS platform for complaints, events, academic resources, and AI-assisted student support.",
+    "tech": ["AppSheet", "Google Workspace"],
+    "features": [
+      "Complaint management",
+      "Event management",
+      "Resource sharing",
+      "AI chatbot"
+    ],
+    "impact": "Improves communication between students, faculty, and administrators.",
+    "liveUrl": "",
+    "repoUrl": ""
+  },
+  {
+    "id": "medi-reach",
+    "title": "MediReach",
+    "icon": "",
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/3304/3304567.png",
+    "coverImage": "/projects/medireach-cover.png",
+    "subtitle": "Digital Healthcare Platform",
+    "description": "A healthcare management system focused on digital patient records, appointment management, and multilingual accessibility.",
+    "tech": ["React", "Firebase"],
+    "features": [
+      "Patient records",
+      "Appointment scheduling",
+      "Healthcare dashboard"
+    ],
+    "impact": "Simplifies healthcare management using digital workflows.",
+    "liveUrl": "",
+    "repoUrl": ""
+  },
+  {
+    "id": "portfolio",
+    "title": "Personal Portfolio",
+    "icon": "",
+    "iconImage": "https://cdn-icons-png.flaticon.com/512/3135/3135789.png",
+    "coverImage": "/projects/portfolio-cover.png",
+    "subtitle": "Interactive Developer Portfolio",
+    "description": "A cinematic portfolio website featuring immersive animations, space-inspired visuals, and project showcases.",
+    "tech": ["Next.js", "Three.js", "Tailwind CSS"],
+    "features": [
+      "Animated background",
+      "Interactive project cards",
+      "Responsive design",
+      "Modern UI"
+    ],
+    "impact": "Showcases projects and achievements through a premium interactive experience.",
+    "liveUrl": "",
+    "repoUrl": ""
   }
 ]
