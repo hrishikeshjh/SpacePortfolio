@@ -94,8 +94,14 @@ The portfolio includes a secure background route that automatically sends your r
    ```env
    RESEND_API_KEY=re_your_key_here
    ```
-2. **Add Resume PDF:** Place your resume PDF in the `public/` directory as `resume.pdf` or `resume-placeholder.pdf`. The endpoint dynamically supports double-extension uploads (e.g. `resume.pdf.pdf`) which often occur on Windows systems.
-3. **Execution Flow:** The visitor submits their email, the client triggers `/api/send-resume`, reads the PDF as base64, and dispatches it straight to their inbox.
+2. **Optional Bot Protection (Cloudflare Turnstile):** To enable Turnstile verification on the resume form and `/api/send-resume` endpoint, set both keys in `.env`:
+   ```env
+   TURNSTILE_SECRET_KEY=your_turnstile_secret_key
+   NEXT_PUBLIC_TURNSTILE_SITE_KEY=your_turnstile_site_key
+   ```
+   Leave these unset in local development to skip Turnstile verification.
+3. **Add Resume PDF:** Place your resume PDF in the `public/` directory as `resume.pdf` or `resume-placeholder.pdf`. The endpoint dynamically supports double-extension uploads (e.g. `resume.pdf.pdf`) which often occur on Windows systems.
+4. **Execution Flow:** The visitor submits their email, the client triggers `/api/send-resume`, reads the PDF as base64, and dispatches it straight to their inbox.
 
 ### 🌌 Looping Background Video
 An ambient space exploration video loops smoothly in the background:

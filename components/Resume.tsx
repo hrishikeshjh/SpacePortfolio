@@ -1,7 +1,28 @@
 'use client'
 
 import { motion, AnimatePresence, useInView } from 'framer-motion'
-import { useRef, useState, FormEvent } from 'react'
+import { useRef, useState, useEffect, FormEvent } from 'react'
+
+declare global {
+  interface Window {
+    turnstile?: {
+      render: (
+        container: HTMLElement,
+        options: {
+          sitekey: string
+          theme?: 'light' | 'dark' | 'auto'
+          callback?: (token: string) => void
+          'expired-callback'?: () => void
+          'error-callback'?: () => void
+        }
+      ) => string
+      reset: (widgetId: string) => void
+      remove: (widgetId: string) => void
+    }
+  }
+}
+
+const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY
 
 export default function Resume() {
   const ref = useRef(null)
@@ -9,8 +30,56 @@ export default function Resume() {
 
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
+  const [turnstileToken, setTurnstileToken] = useState('')
   const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle')
   const [errorMessage, setErrorMessage] = useState('')
+  const turnstileContainerRef = useRef<HTMLDivElement | null>(null)
+  const turnstileWidgetIdRef = useRef<string | null>(null)
+
+  useEffect(() => {
+    if (!TURNSTILE_SITE_KEY || status === 'success') return
+
+    const renderWidget = () => {
+      if (!window.turnstile || !turnstileContainerRef.current) return
+      if (turnstileWidgetIdRef.current) return
+
+      turnstileWidgetIdRef.current = window.turnstile.render(turnstileContainerRef.current, {
+        sitekey: TURNSTILE_SITE_KEY,
+        theme: 'dark',
+        callback: (token: string) => {
+          setTurnstileToken(token)
+          setErrorMessage('')
+        },
+        'expired-callback': () => setTurnstileToken(''),
+        'error-callback': () => setTurnstileToken(''),
+      })
+    }
+
+    if (window.turnstile) {
+      renderWidget()
+    } else {
+      const existingScript = document.querySelector<HTMLScriptElement>(
+        'script[src^="https://challenges.cloudflare.com/turnstile/v0/api.js"]'
+      )
+      if (existingScript) {
+        existingScript.addEventListener('load', renderWidget)
+      } else {
+        const script = document.createElement('script')
+        script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'
+        script.async = true
+        script.defer = true
+        script.onload = renderWidget
+        document.head.appendChild(script)
+      }
+    }
+
+    return () => {
+      if (turnstileWidgetIdRef.current && window.turnstile) {
+        window.turnstile.remove(turnstileWidgetIdRef.current)
+        turnstileWidgetIdRef.current = null
+      }
+    }
+  }, [status])
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault()
@@ -28,15 +97,26 @@ export default function Resume() {
       return
     }
 
+    if (TURNSTILE_SITE_KEY && !turnstileToken) {
+      setStatus('error')
+      setErrorMessage('Please complete the verification challenge.')
+      return
+    }
+
     setStatus('submitting')
 
     try {
+      const payload: { name: string; email: string; turnstileToken?: string } = { name, email }
+      if (TURNSTILE_SITE_KEY) {
+        payload.turnstileToken = turnstileToken
+      }
+
       const res = await fetch('/api/send-resume', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify({ name, email }),
+        body: JSON.stringify(payload),
       })
 
       const data = await res.json()
@@ -46,11 +126,19 @@ export default function Resume() {
       } else {
         setStatus('error')
         setErrorMessage(data.error || 'Something went wrong. Please try again.')
+        if (turnstileWidgetIdRef.current && window.turnstile) {
+          window.turnstile.reset(turnstileWidgetIdRef.current)
+          setTurnstileToken('')
+        }
       }
     } catch (err) {
       console.error(err)
       setStatus('error')
       setErrorMessage('Failed to connect to the server.')
+      if (turnstileWidgetIdRef.current && window.turnstile) {
+        window.turnstile.reset(turnstileWidgetIdRef.current)
+        setTurnstileToken('')
+      }
     }
   }
 
@@ -139,6 +227,10 @@ export default function Resume() {
                     className="w-full px-5 py-4 rounded-2xl bg-white/5 border border-white/10 text-white placeholder-white/20 focus:outline-none focus:border-white/30 transition-colors disabled:opacity-50"
                   />
                 </div>
+
+                {TURNSTILE_SITE_KEY && (
+                  <div ref={turnstileContainerRef} className="pt-1" />
+                )}
 
                 {status === 'error' && (
                   <motion.p
