@@ -37,7 +37,7 @@ export default function TechStack() {
   const isInView = useInView(ref, { once: true, amount: 'some' })
 
   return (
-    <section ref={ref} className="relative py-40 px-6">
+    <section ref={ref} className="relative py-20 sm:py-28 md:py-40 px-5 sm:px-6">
       <div className="max-w-6xl mx-auto">
         {/* kicker */}
         <motion.p
@@ -51,7 +51,7 @@ export default function TechStack() {
 
         {/* title */}
         <motion.h2
-          className="text-4xl md:text-6xl font-semibold text-white mb-20"
+          className="text-3xl sm:text-4xl md:text-6xl font-semibold text-white mb-12 md:mb-20"
           initial={{ opacity: 0, y: 40 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8 }}
@@ -61,7 +61,7 @@ export default function TechStack() {
 
         {/* grid */}
         <motion.div
-          className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-x-10 gap-y-16"
+          className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-x-6 gap-y-10 sm:gap-x-10 sm:gap-y-16"
           initial={{ opacity: 0 }}
           animate={isInView ? { opacity: 1 } : {}}
           transition={{ duration: 0.8, delay: 0.1 }}
@@ -101,7 +101,7 @@ export default function TechStack() {
 
         {/* footer note */}
         <motion.p
-          className="mt-32 text-white/40 text-sm max-w-2xl"
+          className="mt-16 md:mt-32 text-white/40 text-sm max-w-2xl"
           initial={{ opacity: 0 }}
           animate={isInView ? { opacity: 1 } : {}}
           transition={{ duration: 0.8, delay: 0.2 }}

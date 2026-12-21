@@ -4,7 +4,7 @@ import { motion } from 'framer-motion'
 
 export default function Footer() {
   return (
-    <footer className="relative py-12 px-6 border-t border-white/10">
+    <footer className="relative py-10 sm:py-12 px-5 sm:px-6 border-t border-white/10">
       <div className="max-w-7xl mx-auto">
         <motion.div
           className="text-center"
@@ -21,7 +21,7 @@ export default function Footer() {
              not your average vibe coder.
           </p>
           
-          <div className="mt-6 flex justify-center gap-6">
+          <div className="mt-6 flex flex-wrap justify-center gap-5 sm:gap-6">
             <motion.a
               href="https://github.com/hrishikeshjh"
               target="_blank"

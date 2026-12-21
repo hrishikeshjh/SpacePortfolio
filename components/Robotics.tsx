@@ -51,7 +51,7 @@ export default function Robotics() {
   const isInView = useInView(ref, { once: true, amount: 'some' })
 
   return (
-    <section id="robotics" ref={ref} className="relative py-40 px-6">
+    <section id="robotics" ref={ref} className="relative py-20 sm:py-28 md:py-40 px-5 sm:px-6">
       <div className="max-w-6xl mx-auto">
         {/* kicker */}
         <motion.p
@@ -65,7 +65,7 @@ export default function Robotics() {
 
         {/* title */}
         <motion.h2
-          className="text-4xl md:text-6xl font-semibold mb-8 text-white"
+          className="text-3xl sm:text-4xl md:text-6xl font-semibold mb-6 md:mb-8 text-white"
           initial={{ opacity: 0, y: 40 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, ease: 'easeOut' }}
@@ -75,7 +75,7 @@ export default function Robotics() {
 
         {/* subtitle */}
         <motion.p
-          className="text-lg md:text-xl text-white/60 max-w-3xl mb-28"
+          className="text-base sm:text-lg md:text-xl text-white/60 max-w-3xl mb-14 md:mb-28"
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, delay: 0.1 }}
@@ -85,11 +85,11 @@ export default function Robotics() {
         </motion.p>
 
         {/* projects */}
-        <div className="space-y-24">
+        <div className="space-y-14 md:space-y-24">
           {roboticsProjects.map((project) => (
             <motion.div
               key={project.title}
-              className="flex items-start gap-8"
+              className="flex items-start gap-4 sm:gap-8"
               initial={{ opacity: 0, y: 28 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 'some' }}
@@ -99,20 +99,20 @@ export default function Robotics() {
               }}
             >
               {/* content */}
-              <div className="flex-1">
-                <h3 className="text-2xl md:text-3xl font-semibold text-white mb-3">
+              <div className="flex-1 min-w-0">
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-semibold text-white mb-3">
                   {project.title}
                 </h3>
 
-                <p className="text-white/70 text-lg mb-6 leading-relaxed max-w-3xl">
+                <p className="text-white/70 text-base sm:text-lg mb-5 md:mb-6 leading-relaxed max-w-3xl">
                   {project.description}
                 </p>
 
-                <div className="flex flex-wrap gap-3">
+                <div className="flex flex-wrap gap-2 sm:gap-3">
                   {project.tech.map((tech) => (
                     <span
                       key={tech}
-                      className="px-4 py-2 rounded-full text-sm text-white/85 bg-white/5 border border-white/10"
+                      className="px-3 py-1.5 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm text-white/85 bg-white/5 border border-white/10"
                     >
                       {tech}
                     </span>
@@ -125,12 +125,12 @@ export default function Robotics() {
 
         {/* capabilities */}
         <motion.div
-          className="mt-40 pt-16 border-t border-white/10"
+          className="mt-20 md:mt-40 pt-10 md:pt-16 border-t border-white/10"
           initial={{ opacity: 0 }}
           animate={isInView ? { opacity: 1 } : {}}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
             <div>
               <p className="text-white text-lg mb-2">autonomy</p>
               <p className="text-white/50">

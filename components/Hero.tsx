@@ -27,7 +27,7 @@ export default function Hero() {
   }
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center px-6">
+    <section className="relative min-h-[100svh] flex items-center justify-center px-5 sm:px-6 py-16">
       <motion.div
         className="max-w-6xl mx-auto text-center z-10"
         variants={containerVariants}
@@ -36,7 +36,7 @@ export default function Hero() {
       >
         {/* Name */}
         <motion.h1
-          className="text-6xl md:text-8xl lg:text-9xl font-bold mb-6 gradient-text pb-4 leading-[1.1]"
+          className="text-5xl sm:text-6xl md:text-8xl lg:text-9xl font-bold mb-6 gradient-text pb-4 leading-[1.08]"
           variants={itemVariants}
         >
           hrishikesh jha.
@@ -44,14 +44,14 @@ export default function Hero() {
 
         {/* Subtitle */}
         <motion.p
-          className="text-xl md:text-2xl lg:text-3xl text-white/80 mb-4 font-light"
+          className="text-lg sm:text-xl md:text-2xl lg:text-3xl text-white/80 mb-4 font-light"
           variants={itemVariants}
         >
           full stack developer | aiml | robotics | ai systems
         </motion.p>
 
         <motion.p
-          className="text-base md:text-lg text-white/60 mb-12 max-w-2xl mx-auto"
+          className="text-sm sm:text-base md:text-lg text-white/60 mb-10 sm:mb-12 max-w-2xl mx-auto"
           variants={itemVariants}
         >
           turning caffeine into scalable apps, trained models , and slightly overengineered robots.
@@ -59,17 +59,17 @@ export default function Hero() {
 
         {/* CTA Buttons */}
         <motion.div
-          className="flex flex-col sm:flex-row gap-4 justify-center items-center"
+          className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center w-full sm:w-auto"
           variants={itemVariants}
         >
-          <a href="#resume">
-            <button className="group relative px-8 py-4 bg-white text-black font-semibold rounded-full overflow-hidden transition-all duration-300 hover:scale-105 hoverable cursor-pointer">
+          <a href="#resume" className="w-full sm:w-auto">
+            <button className="w-full sm:w-auto group relative px-8 py-4 min-h-[48px] bg-white text-black font-semibold rounded-full overflow-hidden transition-all duration-300 hover:scale-105 hoverable cursor-pointer">
               <span className="relative z-10">my resume.</span>
             </button>
           </a>
 
-          <a href="#contact">
-            <button className="px-8 py-4 border-2 border-white/30 text-white font-semibold rounded-full hover:bg-white/10 hover:border-white/50 transition-all duration-300 hover:scale-105 hoverable">
+          <a href="#contact" className="w-full sm:w-auto">
+            <button className="w-full sm:w-auto px-8 py-4 min-h-[48px] border-2 border-white/30 text-white font-semibold rounded-full hover:bg-white/10 hover:border-white/50 transition-all duration-300 hover:scale-105 hoverable">
               talk to me.
             </button>
           </a>

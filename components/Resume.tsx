@@ -143,7 +143,7 @@ export default function Resume() {
   }
 
   return (
-    <section id="resume" ref={ref} className="relative py-40 px-6">
+    <section id="resume" ref={ref} className="relative py-20 sm:py-28 md:py-40 px-5 sm:px-6">
       <div className="max-w-3xl mx-auto text-center">
         {/* kicker */}
         <motion.p
@@ -157,7 +157,7 @@ export default function Resume() {
 
         {/* title */}
         <motion.h2
-          className="text-4xl md:text-6xl font-semibold text-white mb-8"
+          className="text-3xl sm:text-4xl md:text-6xl font-semibold text-white mb-6 md:mb-8"
           initial={{ opacity: 0, y: 40 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8 }}
@@ -167,7 +167,7 @@ export default function Resume() {
 
         {/* subtitle */}
         <motion.p
-          className="text-white/60 text-lg mb-12 max-w-xl mx-auto"
+          className="text-white/60 text-base sm:text-lg mb-8 md:mb-12 max-w-xl mx-auto"
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, delay: 0.1 }}
@@ -177,7 +177,7 @@ export default function Resume() {
 
         {/* glassmorphic form card */}
         <motion.div
-          className="bg-white/5 border border-white/10 rounded-3xl p-8 md:p-12 text-left backdrop-blur-md"
+          className="bg-white/5 border border-white/10 rounded-3xl p-6 sm:p-8 md:p-12 text-left backdrop-blur-md"
           initial={{ opacity: 0, y: 40 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, delay: 0.2 }}
@@ -229,7 +229,7 @@ export default function Resume() {
                 </div>
 
                 {TURNSTILE_SITE_KEY && (
-                  <div ref={turnstileContainerRef} className="pt-1" />
+                  <div ref={turnstileContainerRef} className="pt-1 overflow-x-auto" />
                 )}
 
                 {status === 'error' && (
