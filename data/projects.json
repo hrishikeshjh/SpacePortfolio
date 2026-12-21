@@ -81,7 +81,7 @@
     ],
     "impact": "Demonstrates autonomous robotics with seamless switching between manual and AI-assisted navigation.",
     "liveUrl": "",
-    "repoUrl": ""
+    "repoUrl": "https://github.com/hrishikeshjh/ROS_2_rover_virtualtraining"
   },
   {
     "id": "soilguard",
@@ -102,7 +102,7 @@
     ],
     "impact": "Presented at Hult Prize India Nationals as an agriculture-focused startup solution.",
     "liveUrl": "https://soilguard.shop/",
-    "repoUrl": "https://github.com/hrishikeshjh/soilguardlastrun"
+    "repoUrl": "https://github.com/hrishikeshjh/Soil_Guard"
   },
   {
     "id": "microplastic",
@@ -311,6 +311,6 @@
     ],
     "impact": "Showcases projects and achievements through a premium interactive experience.",
     "liveUrl": "",
-    "repoUrl": ""
+    "repoUrl": "https://github.com/hrishikeshjh/SpacePortfolio"
   }
 ]
