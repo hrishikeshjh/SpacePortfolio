@@ -5,6 +5,7 @@ import { MotionConfig } from 'framer-motion'
 import CustomCursor from '@/components/CustomCursor'
 import BackgroundVideo from '@/components/BackgroundVideo'
 import DustAssembleSection from '@/components/DustAssembleSection'
+import LoadingScreen from '@/components/LoadingScreen'
 import Hero from '@/components/Hero'
 
 // Code-split below-the-fold sections so Hero mounts and hydrates fast
@@ -20,6 +21,7 @@ const Footer = dynamic(() => import('@/components/Footer'))
 export default function Home() {
   return (
     <MotionConfig reducedMotion="user">
+      <LoadingScreen />
       <main className="relative min-h-screen bg-cosmic-dark overflow-x-clip">
         {/* deepest background */}
         <BackgroundVideo />
