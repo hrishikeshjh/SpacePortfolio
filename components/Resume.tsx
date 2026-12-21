@@ -26,7 +26,7 @@ const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY
 
 export default function Resume() {
   const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, margin: '-100px' })
+  const isInView = useInView(ref, { once: true, amount: 'some' })
 
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
@@ -37,7 +37,7 @@ export default function Resume() {
   const turnstileWidgetIdRef = useRef<string | null>(null)
 
   useEffect(() => {
-    if (!TURNSTILE_SITE_KEY || status === 'success') return
+    if (!TURNSTILE_SITE_KEY || !isInView || status === 'success') return
 
     const renderWidget = () => {
       if (!window.turnstile || !turnstileContainerRef.current) return
@@ -79,7 +79,7 @@ export default function Resume() {
         turnstileWidgetIdRef.current = null
       }
     }
-  }, [status])
+  }, [isInView, status])
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault()

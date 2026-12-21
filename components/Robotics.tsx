@@ -64,7 +64,7 @@ const roboticsProjects: RoboticsProject[] = [
 
 export default function Robotics() {
   const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, margin: '-100px' })
+  const isInView = useInView(ref, { once: true, amount: 'some' })
 
   return (
     <section id="robotics" ref={ref} className="relative py-40 px-6">
@@ -102,15 +102,15 @@ export default function Robotics() {
 
         {/* projects */}
         <div className="space-y-24">
-          {roboticsProjects.map((project, index) => (
+          {roboticsProjects.map((project) => (
             <motion.div
               key={project.title}
               className="flex items-start gap-8"
-              initial={{ opacity: 0, y: 60 }}
-              animate={isInView ? { opacity: 1, y: 0 } : {}}
+              initial={{ opacity: 0, y: 28 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 'some' }}
               transition={{
-                duration: 0.9,
-                delay: index * 0.12,
+                duration: 0.5,
                 ease: 'easeOut',
               }}
             >

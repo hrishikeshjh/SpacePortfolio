@@ -30,7 +30,7 @@ const education = [
 
 export default function Education() {
   const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, margin: '-100px' })
+  const isInView = useInView(ref, { once: true, amount: 'some' })
 
   return (
     <section ref={ref} className="relative py-40 px-6">
@@ -57,15 +57,15 @@ export default function Education() {
 
         {/* timeline */}
         <div className="space-y-24 relative">
-          {education.map((edu, index) => (
+          {education.map((edu) => (
             <motion.div
               key={edu.institution}
               className="relative pl-8"
-              initial={{ opacity: 0, y: 40 }}
-              animate={isInView ? { opacity: 1, y: 0 } : {}}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 'some' }}
               transition={{
-                duration: 0.8,
-                delay: index * 0.15,
+                duration: 0.5,
                 ease: 'easeOut',
               }}
             >

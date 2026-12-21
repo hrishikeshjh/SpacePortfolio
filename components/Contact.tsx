@@ -5,7 +5,7 @@ import { useRef, useState } from 'react'
 
 export default function Contact() {
   const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, margin: '-100px' })
+  const isInView = useInView(ref, { once: true, amount: 'some' })
 
   const [email, setEmail] = useState('')
   const [message, setMessage] = useState('')

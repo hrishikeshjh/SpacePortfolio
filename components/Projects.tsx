@@ -73,7 +73,7 @@ export function ProjectModal({
       <div className="absolute inset-0 bg-black/75 backdrop-blur-md" />
 
       <motion.div
-        className="relative bg-[#0d0d12]/95 border border-white/10 rounded-3xl p-6 md:p-10 max-w-4xl w-full max-h-[85vh] overflow-y-auto z-[60] shadow-2xl backdrop-blur-xl"
+        className="relative bg-[#0d0d12]/95 border border-white/10 rounded-3xl p-6 md:p-10 max-w-4xl w-full max-h-[85vh] overflow-y-auto z-[60] shadow-2xl"
         initial={{ scale: 0.95, y: 20 }}
         animate={{ scale: 1, y: 0 }}
         exit={{ scale: 0.95, y: 20 }}
@@ -93,7 +93,15 @@ export function ProjectModal({
           <div className="lg:col-span-7 space-y-6">
             {project.iconImage ? (
               <div className="w-20 h-20 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center overflow-hidden p-4">
-                <img src={project.iconImage} alt={project.title} className="w-full h-full object-contain filter invert opacity-90" />
+                <img
+                  src={project.iconImage}
+                  alt={project.title}
+                  width={48}
+                  height={48}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full h-full object-contain filter invert opacity-90"
+                />
               </div>
             ) : project.icon ? (
               <div className="text-5xl">{project.icon}</div>
@@ -193,7 +201,7 @@ export default function Projects({
   onSelectProject: (project: Project) => void
 }) {
   const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, margin: '-100px' })
+  const isInView = useInView(ref, { once: true, amount: 'some' })
 
   return (
     <section id="projects" ref={ref} className="relative py-40 px-6">
@@ -220,14 +228,14 @@ export default function Projects({
 
         {/* list */}
         <div className="space-y-24">
-          {(projectsData as Project[]).map((project, index) => (
+          {(projectsData as Project[]).map((project) => (
             <motion.div
               key={project.id}
-              initial={{ opacity: 0, y: 40 }}
-              animate={isInView ? { opacity: 1, y: 0 } : {}}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 'some' }}
               transition={{
-                duration: 0.8,
-                delay: index * 0.12,
+                duration: 0.45,
                 ease: 'easeOut',
               }}
             >

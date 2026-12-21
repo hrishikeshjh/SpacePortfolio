@@ -7,24 +7,51 @@ export default function BackgroundVideo() {
 
   useEffect(() => {
     const video = videoRef.current
-    if (video) {
-      // Force muted property in DOM to bypass the React attribute serialization bug
-      video.muted = true
-      // Attempt autoplay programmatically
+    if (!video) return
+
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    // Force muted property in DOM to bypass the React attribute serialization bug
+    video.muted = true
+
+    const playVideo = () => {
+      if (prefersReduced || document.hidden) return
       video.play().catch((err) => {
         console.warn('Autoplay blocked by browser policy:', err)
       })
     }
+
+    if (!prefersReduced) {
+      playVideo()
+    } else {
+      video.pause()
+    }
+
+    const onVisibilityChange = () => {
+      if (document.hidden) {
+        video.pause()
+      } else {
+        playVideo()
+      }
+    }
+
+    document.addEventListener('visibilitychange', onVisibilityChange)
+    return () => {
+      document.removeEventListener('visibilitychange', onVisibilityChange)
+    }
   }, [])
 
   return (
-    <div className="fixed inset-0 w-full h-full overflow-hidden z-[1] pointer-events-none">
+    <div
+      className="fixed inset-0 w-full h-full overflow-hidden z-[1] pointer-events-none"
+      style={{ transform: 'translateZ(0)' }}
+    >
       <video
         ref={videoRef}
         autoPlay
         loop
         muted
         playsInline
+        preload="metadata"
         className="w-full h-full object-cover opacity-45"
       >
         <source src="/An_ultra_realistic_cinematic_j.mp4" type="video/mp4" />

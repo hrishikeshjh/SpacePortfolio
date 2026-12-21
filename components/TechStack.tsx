@@ -34,7 +34,7 @@ const techStack: TechItem[] = [
 
 export default function TechStack() {
   const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, margin: '-100px' })
+  const isInView = useInView(ref, { once: true, amount: 'some' })
 
   return (
     <section ref={ref} className="relative py-40 px-6">
@@ -71,7 +71,7 @@ export default function TechStack() {
               key={tech.name}
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5, delay: index * 0.04 }}
+              transition={{ duration: 0.4, delay: Math.min(index * 0.025, 0.25) }}
               className="flex flex-col items-start"
             >
               {/* ios-style icon */}
@@ -79,6 +79,10 @@ export default function TechStack() {
                 <img
                   src={tech.icon}
                   alt={tech.name}
+                  width={36}
+                  height={36}
+                  loading="lazy"
+                  decoding="async"
                   className="w-9 h-9 object-contain"
                 />
               </div>

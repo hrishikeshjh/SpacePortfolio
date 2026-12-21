@@ -5,7 +5,7 @@ import { useRef } from 'react'
 
 export default function About() {
   const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, margin: '-100px' })
+  const isInView = useInView(ref, { once: true, amount: 'some' })
 
   return (
     <section ref={ref} className="relative py-40 px-6">

@@ -24,7 +24,16 @@ body {
   background: #0a0a0f;
   color: #ffffff;
   overflow-x: hidden;
-  cursor: none;
+}
+
+@media (min-width: 768px) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  body,
+  a,
+  button,
+  input,
+  textarea {
+    cursor: none;
+  }
 }
 
 /* Custom Scrollbar */
@@ -98,11 +107,6 @@ body {
 .magnetic {
   position: relative;
   transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-/* Hide default cursor on interactive elements */
-a, button, input, textarea {
-  cursor: none;
 }
 
 /* ── Black-hole cursor animations ─────────────────────────────── */
