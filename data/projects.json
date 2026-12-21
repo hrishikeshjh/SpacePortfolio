@@ -42,13 +42,13 @@
     "repoUrl": "https://github.com/hrishikeshjh/Drone-Agriculture-Monitor"
   },
   {
-    "id": "friday",
-    "title": "FRIDAY",
+    "id": "edith",
+    "title": "Edith",
     "icon": "",
     "iconImage": "https://cdn-icons-png.flaticon.com/512/826/826118.png",
     "coverImage": "/projects/friday-cover.png",
     "subtitle": "Iron Man–Style AI Assistant",
-    "description": "FRIDAY is a voice-controlled AI assistant inspired by JARVIS that automates everyday workflows using natural conversations, AI reasoning, and productivity integrations.",
+    "description": "Edith is a voice-controlled AI assistant inspired by JARVIS that automates everyday workflows using natural conversations, AI reasoning, and productivity integrations.",
     "tech": ["Python", "Gemini API", "SpeechRecognition", "gTTS", "Google APIs"],
     "features": [
       "Wake word activation",
@@ -125,61 +125,22 @@
     "repoUrl": "https://github.com/hrishikeshjh/SIH-Microplastics"
   },
   {
-    "id": "droneagri-analyst",
-    "title": "DroneAgri Analyst",
+    "id": "techno-edu",
+    "title": "TechnoEdu",
     "icon": "",
-    "iconImage": "https://cdn-icons-png.flaticon.com/512/2972/2972185.png",
-    "coverImage": "/projects/droneagri-cover.png",
-    "subtitle": "Agricultural Analytics Dashboard",
-    "description": "A modern analytics dashboard visualizing AI-generated crop insights, drone imagery, and farming recommendations.",
-    "tech": ["React", "Tailwind CSS", "Chart.js", "Python"],
+    "subtitle": "Full-Stack Exam Preparation Platform & RAG AI Mock Test Engine",
+    "description": "A full-stack exam preparation platform pairing 36 structured visual exam blueprints, sequential CBT gates, proctored fullscreen mock tests, curated video-lecture roadmaps, daily streaks, and a hybrid FAISS + FTS5 RAG AI question generator.",
+    "tech": ["React", "TypeScript", "Node.js", "Tailwind CSS", "SQLite", "FAISS", "RAG"],
     "features": [
-      "Interactive analytics",
-      "Drone image visualization",
-      "Crop health reports",
-      "Responsive dashboard"
+      "36 visual exam blueprints with sequential CBT gates",
+      "Fullscreen proctored CBT mock tests with anti-cheat",
+      "Hybrid FAISS + FTS5 RAG AI question generator",
+      "Curated video-lecture roadmaps and daily streaks",
+      "Role-gated admin panel and hardened authentication"
     ],
-    "impact": "Transforms complex agricultural AI outputs into intuitive visual insights.",
-    "liveUrl": "",
-    "repoUrl": "https://github.com/hrishikeshjh/droneagri-analystfinal"
-  },
-  {
-    "id": "esp32-cam",
-    "title": "ESP32-CAM Streaming Server",
-    "icon": "",
-    "iconImage": "https://cdn-icons-png.flaticon.com/512/1048/1048953.png",
-    "coverImage": "/projects/esp32cam-cover.png",
-    "subtitle": "Wireless Camera Streaming System",
-    "description": "A lightweight MJPEG streaming server using ESP32-CAM capable of operating independently in Wi-Fi access point mode.",
-    "tech": ["ESP32", "Arduino", "C++"],
-    "features": [
-      "Live MJPEG stream",
-      "Flash control",
-      "AP mode",
-      "OLED integration"
-    ],
-    "impact": "Provides portable wireless video streaming for robotics and IoT projects.",
-    "liveUrl": "",
-    "repoUrl": ""
-  },
-  {
-    "id": "fire-detection",
-    "title": "Fire Detection System",
-    "icon": "",
-    "iconImage": "https://cdn-icons-png.flaticon.com/512/785/785116.png",
-    "coverImage": "/projects/fire-cover.png",
-    "subtitle": "IoT Fire Monitoring Platform",
-    "description": "An ESP32-based smart monitoring system that detects fire hazards and visualizes live environmental information through a web dashboard.",
-    "tech": ["ESP32", "Arduino", "OpenWeather API"],
-    "features": [
-      "Flame detection",
-      "Live monitoring",
-      "Weather integration",
-      "Web dashboard"
-    ],
-    "impact": "Enhances early fire detection using affordable IoT hardware.",
-    "liveUrl": "",
-    "repoUrl": ""
+    "impact": "Brings structured exam preparation, proctored mock testing, and AI-assisted practice into one platform.",
+    "liveUrl": "https://technoedu-production.up.railway.app",
+    "repoUrl": "https://github.com/hrishikeshjh/Techno_Edu"
   },
   {
     "id": "smart-home",
@@ -218,99 +179,5 @@
     "impact": "Combines e-commerce with smart plant care guidance.",
     "liveUrl": "https://greenleaf.vercel.app",
     "repoUrl": ""
-  },
-  {
-    "id": "second-brain",
-    "title": "Second Brain",
-    "icon": "",
-    "iconImage": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
-    "coverImage": "/projects/secondbrain-cover.png",
-    "subtitle": "Personal Productivity Platform",
-    "description": "An intelligent productivity system that centralizes habits, assignments, calendars, gym progress, and personal knowledge into one modern workspace.",
-    "tech": ["Next.js", "React", "Firebase"],
-    "features": [
-      "Calendar sync",
-      "Habit tracking",
-      "Assignment planner",
-      "GitHub-style activity graph"
-    ],
-    "impact": "Creates a unified digital productivity ecosystem.",
-    "liveUrl": "",
-    "repoUrl": ""
-  },
-  {
-    "id": "desktop-pet",
-    "title": "Desktop Pet AI",
-    "icon": "",
-    "iconImage": "https://cdn-icons-png.flaticon.com/512/616/616408.png",
-    "coverImage": "/projects/pet-cover.png",
-    "subtitle": "Interactive AI Desktop Companion",
-    "description": "A desktop companion that reacts intelligently to coding sessions, AI agents, music playback, and system activity through expressive animations.",
-    "tech": ["Electron", "Python", "JavaScript"],
-    "features": [
-      "Interactive desktop animations",
-      "Typing while AI thinks",
-      "Music reactions",
-      "Idle behaviors"
-    ],
-    "impact": "Makes desktop workflows more engaging and interactive.",
-    "liveUrl": "",
-    "repoUrl": ""
-  },
-  {
-    "id": "campus-life",
-    "title": "Campus Life",
-    "icon": "",
-    "iconImage": "https://cdn-icons-png.flaticon.com/512/8074/8074794.png",
-    "coverImage": "/projects/campus-life-cover.png",
-    "subtitle": "Complete Campus Management System",
-    "description": "A centralized SaaS platform for complaints, events, academic resources, and AI-assisted student support.",
-    "tech": ["AppSheet", "Google Workspace"],
-    "features": [
-      "Complaint management",
-      "Event management",
-      "Resource sharing",
-      "AI chatbot"
-    ],
-    "impact": "Improves communication between students, faculty, and administrators.",
-    "liveUrl": "",
-    "repoUrl": ""
-  },
-  {
-    "id": "medi-reach",
-    "title": "MediReach",
-    "icon": "",
-    "iconImage": "https://cdn-icons-png.flaticon.com/512/3304/3304567.png",
-    "coverImage": "/projects/medireach-cover.png",
-    "subtitle": "Digital Healthcare Platform",
-    "description": "A healthcare management system focused on digital patient records, appointment management, and multilingual accessibility.",
-    "tech": ["React", "Firebase"],
-    "features": [
-      "Patient records",
-      "Appointment scheduling",
-      "Healthcare dashboard"
-    ],
-    "impact": "Simplifies healthcare management using digital workflows.",
-    "liveUrl": "",
-    "repoUrl": ""
-  },
-  {
-    "id": "portfolio",
-    "title": "Personal Portfolio",
-    "icon": "",
-    "iconImage": "https://cdn-icons-png.flaticon.com/512/3135/3135789.png",
-    "coverImage": "/projects/portfolio-cover.png",
-    "subtitle": "Interactive Developer Portfolio",
-    "description": "A cinematic portfolio website featuring immersive animations, space-inspired visuals, and project showcases.",
-    "tech": ["Next.js", "Three.js", "Tailwind CSS"],
-    "features": [
-      "Animated background",
-      "Interactive project cards",
-      "Responsive design",
-      "Modern UI"
-    ],
-    "impact": "Showcases projects and achievements through a premium interactive experience.",
-    "liveUrl": "",
-    "repoUrl": "https://github.com/hrishikeshjh/SpacePortfolio"
   }
 ]

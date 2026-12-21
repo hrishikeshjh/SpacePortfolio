@@ -13,7 +13,7 @@ interface RoboticsProject {
 
 const roboticsProjects: RoboticsProject[] = [
   {
-    title: 'knullzone',
+    title: 'KnullZone',
     description:
       'an advanced robotics platform combining real-time video streaming, ai-assisted navigation, embedded systems, and remote control. built with a modular architecture integrating computer vision and iot.',
     tech: ['esp32-cam', 'raspberry pi', 'python', 'opencv', 'flask', 'websockets'],
@@ -21,7 +21,7 @@ const roboticsProjects: RoboticsProject[] = [
     iconImage: 'https://cdn-icons-png.flaticon.com/512/1048/1048953.png',
   },
   {
-    title: 'agrisky drone',
+    title: 'AgriSky Drone',
     description:
       'an autonomous precision agriculture platform utilizing drone-based imagery, computer vision, and ai models to track crop wellness, find dry areas, and identify diseases.',
     tech: ['python', 'flask', 'opencv', 'tensorflow', 'esp32-cam', 'raspberry pi'],
@@ -29,7 +29,7 @@ const roboticsProjects: RoboticsProject[] = [
     iconImage: 'https://cdn-icons-png.flaticon.com/512/2909/2909761.png',
   },
   {
-    title: 'autonomous rover',
+    title: 'Autonomous Rover',
     description:
       'a dual-mode explorer rover enabling gamepad remote command alongside lidar/ultrasonic obstacle avoidance and path planning using raspberry pi and microcontrollers.',
     tech: ['raspberry pi', 'python', 'esp32', 'arduino', 'l298n', 'opencv'],
@@ -37,23 +37,7 @@ const roboticsProjects: RoboticsProject[] = [
     iconImage: 'https://cdn-icons-png.flaticon.com/512/2972/2972185.png',
   },
   {
-    title: 'esp32-cam streaming server',
-    description:
-      'a lightweight mjpeg streaming server that can operate independently as an access point, providing low-latency wireless camera telemetry for robotics integration.',
-    tech: ['esp32', 'arduino', 'c++'],
-    icon: '',
-    iconImage: 'https://cdn-icons-png.flaticon.com/512/1048/1048953.png',
-  },
-  {
-    title: 'fire detection system',
-    description:
-      'an iot fire safety system utilizing flame sensors and environment data logging to trigger instant hazard detection and alert dashboards over standard protocols.',
-    tech: ['esp32', 'arduino', 'openweather api'],
-    icon: '',
-    iconImage: 'https://cdn-icons-png.flaticon.com/512/785/785116.png',
-  },
-  {
-    title: 'smart home automation',
+    title: 'Smart Home Automation',
     description:
       'an embedded home automation hub integrated with voice assistants through microcontrollers, managing electrical relays, energy usage, and hardware stability.',
     tech: ['esp32', 'sinric pro', 'arduino'],

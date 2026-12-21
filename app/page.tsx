@@ -41,15 +41,11 @@ export default function Home() {
             <TechStack />
           </DustAssembleSection>
 
-          <DustAssembleSection intrinsicHeight={3200}>
+          <DustAssembleSection intrinsicHeight={1900}>
             <Projects />
           </DustAssembleSection>
 
-          <DustAssembleSection intrinsicHeight={820}>
-            <Resume />
-          </DustAssembleSection>
-
-          <DustAssembleSection intrinsicHeight={1650}>
+          <DustAssembleSection intrinsicHeight={1250}>
             <Robotics />
           </DustAssembleSection>
 
@@ -59,6 +55,10 @@ export default function Home() {
 
           <DustAssembleSection intrinsicHeight={780}>
             <Contact />
+          </DustAssembleSection>
+
+          <DustAssembleSection intrinsicHeight={820}>
+            <Resume />
           </DustAssembleSection>
 
           <Footer />
