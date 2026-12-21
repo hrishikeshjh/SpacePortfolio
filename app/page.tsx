@@ -3,7 +3,6 @@
 import dynamic from 'next/dynamic'
 import { MotionConfig } from 'framer-motion'
 import CustomCursor from '@/components/CustomCursor'
-import Starfield from '@/components/Starfield'
 import BackgroundVideo from '@/components/BackgroundVideo'
 import DustAssembleSection from '@/components/DustAssembleSection'
 import Hero from '@/components/Hero'
@@ -24,7 +23,6 @@ export default function Home() {
       <main className="relative min-h-screen bg-cosmic-dark overflow-x-clip">
         {/* deepest background */}
         <BackgroundVideo />
-        <Starfield />
 
         {/* custom cursor (above effects, below content) */}
         <CustomCursor />

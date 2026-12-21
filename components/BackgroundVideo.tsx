@@ -1,64 +1,19 @@
-'use client'
-
-import { useEffect, useRef } from 'react'
-
 export default function BackgroundVideo() {
-  const videoRef = useRef<HTMLVideoElement>(null)
-
-  useEffect(() => {
-    const video = videoRef.current
-    if (!video) return
-
-    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    // Force muted property in DOM to bypass the React attribute serialization bug
-    video.muted = true
-
-    const playVideo = () => {
-      if (prefersReduced || document.hidden) return
-      video.play().catch((err) => {
-        console.warn('Autoplay blocked by browser policy:', err)
-      })
-    }
-
-    if (!prefersReduced) {
-      playVideo()
-    } else {
-      video.pause()
-    }
-
-    const onVisibilityChange = () => {
-      if (document.hidden) {
-        video.pause()
-      } else {
-        playVideo()
-      }
-    }
-
-    document.addEventListener('visibilitychange', onVisibilityChange)
-    return () => {
-      document.removeEventListener('visibilitychange', onVisibilityChange)
-    }
-  }, [])
-
   return (
     <div
+      aria-hidden="true"
       className="fixed inset-0 w-full h-full overflow-hidden z-[1] pointer-events-none"
       style={{ transform: 'translateZ(0)' }}
     >
-      <video
-        ref={videoRef}
-        autoPlay
-        loop
-        muted
-        playsInline
-        preload="metadata"
-        className="w-full h-full object-cover opacity-45"
-      >
-        <source src="/An_ultra_realistic_cinematic_j.mp4" type="video/mp4" />
-      </video>
-      {/* Subtle dark tint overlay to guarantee clear readability of foreground content */}
-      <div className="absolute inset-0 bg-[#0a0a0f]/40" />
-      <div className="absolute inset-0 bg-gradient-to-b from-[#0a0a0f] via-transparent to-[#0a0a0f] opacity-60" />
+      <img
+        src="/Gemini_Generated_Image_d45120cbef625733.png"
+        alt=""
+        decoding="async"
+        className="w-full h-full object-cover object-[50%_25%] scale-[1.03] opacity-40"
+      />
+      {/* Dark tint & vignette to keep foreground white text readable over bright highlights */}
+      <div className="absolute inset-0 bg-[#0a0a0f]/55" />
+      <div className="absolute inset-0 bg-gradient-to-b from-[#0a0a0f]/75 via-[#0a0a0f]/25 to-[#0a0a0f]/85" />
     </div>
   )
 }
