@@ -1516,3 +1516,35 @@ button.tx-kbd:active {
     animation: none;
   }
 }
+
+.profile-button {
+  font: 12px/1.6 var(--font-mono);
+  color: var(--fg-dim);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#profile {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  margin: auto;
+  width: min(100%, 42rem);
+  max-width: 100%;
+  max-height: 100dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: var(--bg);
+  color: var(--fg);
+}
+#profile::backdrop { background: rgb(0 0 0 / 75%); }
+#profile article { padding: clamp(24px, 5vw, 48px); }
+#profile button { cursor: pointer; font: 13px var(--font-mono); margin-bottom: 24px; }
+#profile h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.12; }
+#profile h2, #profile nav { margin-top: 28px; }
+#profile p, #profile li { margin-top: 16px; line-height: 1.6; }
+#profile nav { display: flex; flex-wrap: wrap; gap: 18px; }
+#profile a, #profile button { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+/* Avoid flashing the fallback while the animation modules load. */
+#profile[open]:not(:modal) { animation: show-profile 0s 0.6s backwards; }
+@keyframes show-profile { from { visibility: hidden; } to { visibility: visible; } }

@@ -1,4 +1,4 @@
-# hrishikesh.xyz
+# hrishikeshjha.xyz
 
 interactive scroll-only portfolio for hrishikesh jha — static html, css, javascript, three.js, and lenis. zero build step.
 

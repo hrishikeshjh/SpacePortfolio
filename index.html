@@ -5,12 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#010204" />
-    <title>hrishikesh jha — supposedly building things</title>
-    <meta
-      name="description"
-      content="a mildly dramatic portfolio from hrishikesh jha: 21, kolkata, b.tech cse at techno india university, organizer at gdg on campus tiu. mostly robotics, ai/ml, iot, and caffeine."
-    />
-    <meta name="author" content="hrishikesh jha" />
+    <title>Hrishikesh Jha | Robotics &amp; AI Portfolio</title>
+    <meta name="description" content="Explore Hrishikesh Jha’s robotics and AI projects, from a ROS 2 rover simulator to microplastic detection. Based in Kolkata, studying at Techno India University." />
+    <meta name="author" content="Hrishikesh Jha" />
+    <link rel="canonical" href="https://hrishikeshjha.xyz/" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Hrishikesh Jha | Robotics &amp; AI Portfolio" />
+    <meta property="og:url" content="https://hrishikeshjha.xyz/" />
+    <meta property="og:description" content="Robotics, computer vision and AI projects by Hrishikesh Jha in Kolkata, India." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://hrishikeshjha.xyz/",
+        "name": "Hrishikesh Jha | Robotics & AI Portfolio",
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "https://hrishikeshjha.xyz/#person",
+          "name": "Hrishikesh Jha",
+          "url": "https://hrishikeshjha.xyz/",
+          "homeLocation": { "@type": "City", "name": "Kolkata" },
+          "affiliation": { "@type": "CollegeOrUniversity", "name": "Techno India University" },
+          "knowsAbout": ["Robotics", "Computer vision", "Machine learning", "IoT"],
+          "sameAs": ["https://github.com/hrishikeshjh", "https://www.linkedin.com/in/hrishikeshjha1/"]
+        }
+      }
+    </script>
     <link rel="preload" href="./fonts/CalSansVF.woff2" as="font" type="font/woff2" crossorigin />
     <link
       rel="preload"
@@ -51,6 +71,25 @@
       <div id="station-layer"></div>
       <div id="ui-layer"></div>
     </main>
+
+    <dialog open id="profile" aria-labelledby="profile-name" data-lenis-prevent>
+      <article>
+        <form method="dialog" hidden><button>back to animation ×</button></form>
+        <h1 id="profile-name">Hrishikesh Jha</h1>
+        <p>I build robots and computer vision tools in Kolkata, India. I’m studying computer science and engineering with a focus on AI and machine learning at Techno India University, where I help organize GDG on Campus TIU.</p>
+        <h2>Selected projects</h2>
+        <ul>
+          <li><a href="https://github.com/hrishikeshjh/KnullZone">Knull Zone</a> simulates a snake robot searching caves for survivors using lidar and thermal sensing.</li>
+          <li><a href="https://github.com/hrishikeshjh/ROS_2_rover_virtualtraining">ROS 2 Rover</a> lets you test navigation and mapping in Gazebo without a physical rover.</li>
+          <li><a href="https://github.com/hrishikeshjh/SIH-Microplastics">Microplastic detection</a> uses OpenCV to isolate particles in water sample images and generates downloadable reports.</li>
+        </ul>
+        <nav aria-label="Profiles and résumé">
+          <a href="https://github.com/hrishikeshjh" rel="me">GitHub</a>
+          <a href="https://www.linkedin.com/in/hrishikeshjha1/" rel="me">LinkedIn</a>
+          <a href="./resume/hrishikesh-jha-cv.pdf">Résumé (PDF)</a>
+        </nav>
+      </article>
+    </dialog>
 
     <script type="module" src="./js/main.js"></script>
   </body>

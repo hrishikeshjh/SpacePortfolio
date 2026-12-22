@@ -13,7 +13,7 @@ export const ICONS = {
 export const PROFILE = {
   name: "hrishikesh jha",
   handle: "hrishikesh",
-  domain: "hrishikesh.xyz",
+  domain: "hrishikeshjha.xyz",
   url: "https://github.com/hrishikeshjh",
   age: 21,
   title: "pre final year organiser · gdg on campus tiu",

@@ -252,6 +252,17 @@ function mountProjectsTunnelChapter({ field, receiver, container, reducedMotion,
   };
 }
 
+const profile = document.getElementById("profile");
+
+function profileButton(label) {
+  const button = document.createElement("button");
+  button.className = "tx-key profile-button";
+  button.textContent = label;
+  button.setAttribute("aria-haspopup", "dialog");
+  button.addEventListener("click", () => profile.showModal());
+  return button;
+}
+
 function init() {
   const root = document.getElementById("app");
   const scrollTrack = document.getElementById("scroll-track");
@@ -521,7 +532,7 @@ function init() {
     hp.appendChild(hpSig.el);
 
     const gateSwitch = createModeSwitch("gate-mode-switch");
-    wrap.append(status, actions, hp);
+    wrap.append(status, actions, profileButton("Hrishikesh Jha · text portfolio"), hp);
     uiLayer.append(wrap, gateSwitch.el);
     uiCleanups.push(() => {
       statusSig.destroy();
@@ -604,6 +615,10 @@ function init() {
       li.appendChild(a);
       socials.appendChild(li);
     }
+
+    const textItem = document.createElement("li");
+    textItem.append(profileButton("text portfolio"));
+    socials.append(textItem);
 
     const chapterP = document.createElement("p");
     chapterP.className = "hud-freq";
@@ -1063,6 +1078,7 @@ function init() {
   // Also add theme toggle button right on the gate screen bottom-right? Keep gate ultra-clean!
   // Global keyboard shortcuts (never hijack text input!)
   window.addEventListener("keydown", (ev) => {
+    if (profile.open || ev.target?.closest?.("button, a")) return;
     if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
     if (ev.target?.tagName === "INPUT" || ev.target?.tagName === "TEXTAREA") return;
     if (phase === "gate") {
@@ -1094,3 +1110,6 @@ function init() {
 }
 
 init();
+// Keep the HTML portfolio available if the animation cannot start.
+profile.close();
+profile.querySelector("form").hidden = false;
