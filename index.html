@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="ice">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#010204" />
+    <title>hrishikesh jha — supposedly building things</title>
+    <meta
+      name="description"
+      content="a mildly dramatic portfolio from hrishikesh jha: 21, kolkata, b.tech cse at techno india university, organizer at gdg on campus tiu. mostly robotics, ai/ml, iot, and caffeine."
+    />
+    <meta name="author" content="hrishikesh jha" />
+    <link rel="preload" href="./fonts/CalSansVF.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="./fonts/GeistMono_Variable.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="modulepreload" href="./vendor/three.module.min.js" />
+    <link rel="modulepreload" href="./vendor/lenis.mjs" />
+    <link rel="modulepreload" href="./js/main.js" />
+    <link rel="modulepreload" href="./js/field.js" />
+    <link rel="icon" href="./favicon.ico?v=2" sizes="32x32" type="image/x-icon" />
+    <link rel="icon" href="./icon.svg?v=2" sizes="any" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-icon.png?v=2" sizes="180x180" type="image/png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="scroll-track" aria-hidden="true"></div>
+    <main id="app" class="tx-root" data-cursor="particle">
+      <canvas id="field-canvas" class="field-canvas" aria-hidden="true"></canvas>
+
+      <div id="bio-layer" class="bio-layer">
+        <div id="bio-wrap" class="bio-wrap" data-revealed="false">
+          <div class="bio-card">
+            <div id="bio-copy" class="bio-copy"></div>
+            <div class="tx-fade bio-footer" style="--d: 900ms">
+              <div class="bio-footer-row">
+                <div id="bio-waveform-slot"></div>
+                <span id="bio-handle" class="bio-handle"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="captions-layer"></div>
+      <div id="station-layer"></div>
+      <div id="ui-layer"></div>
+    </main>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
