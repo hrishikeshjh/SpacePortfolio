@@ -56,6 +56,7 @@ const PROJECT_BEATS = [
   ...PROJECTS.map((proj) => ({
     title: proj.title,
     caption: `${proj.index} · ${proj.blurb}`,
+    details: proj.details,
     href: proj.href,
     live: proj.live,
     index: proj.index,
@@ -186,9 +187,16 @@ function mountProjectsTunnelChapter({ field, receiver, container, reducedMotion,
           captionSigs[i] = sig;
           el.appendChild(sig.el);
 
-          if (b.href || b.live) {
+          if (b.details || b.href || b.live) {
             const links = document.createElement("span");
             links.className = "tunnel-caption-links";
+            if (b.details) {
+              const a = document.createElement("a");
+              a.className = "tx-key";
+              a.href = b.details;
+              a.textContent = "project details";
+              links.appendChild(a);
+            }
             if (b.href) {
               const a = document.createElement("a");
               a.className = "tx-key";

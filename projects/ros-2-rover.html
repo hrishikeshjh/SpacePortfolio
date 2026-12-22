@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-theme="ice">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ROS 2 Rover | Autonomous rover simulation by Hrishikesh Jha</title>
+    <meta name="description" content="A differential-drive rover simulator for testing indoor mapping, autonomous patrols, and obstacle avoidance in ROS 2 and Gazebo." />
+    <link rel="canonical" href="https://hrishikeshjha.xyz/projects/ros-2-rover" />
+    <link rel="icon" href="/icon.svg?v=2" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ROS 2 Rover | Autonomous rover simulation by Hrishikesh Jha" />
+    <meta property="og:description" content="A differential-drive rover simulator for testing indoor mapping, autonomous patrols, and obstacle avoidance in ROS 2 and Gazebo." />
+    <meta property="og:url" content="https://hrishikeshjha.xyz/projects/ros-2-rover" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/projects/projects.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://hrishikeshjha.xyz/projects/ros-2-rover",
+  "name": "ROS 2 Rover | Autonomous rover simulation by Hrishikesh Jha",
+  "description": "A differential-drive rover simulator for testing indoor mapping, autonomous patrols, and obstacle avoidance in ROS 2 and Gazebo.",
+  "mainEntity": {
+    "@type": "SoftwareSourceCode",
+    "name": "ROS 2 Rover",
+    "codeRepository": "https://github.com/hrishikeshjh/ROS_2_rover_virtualtraining"
+  },
+  "isPartOf": {
+    "@type": "ProfilePage",
+    "@id": "https://hrishikeshjha.xyz/",
+    "name": "Hrishikesh Jha | Robotics & AI Portfolio"
+  }
+}
+    </script>
+  </head>
+  <body class="project-page">
+    <header class="project-header">
+      <a href="/">← Hrishikesh Jha’s portfolio</a>
+    </header>
+    <main id="main">
+      <article>
+        <header class="project-intro">
+          <p class="project-topic">Autonomous rover simulation</p>
+          <h1>ROS 2 Rover</h1>
+          <p class="project-summary">A differential-drive rover simulator for testing indoor mapping, autonomous patrols, and obstacle avoidance in ROS 2 and Gazebo.</p>
+          <p class="project-stack">ROS 2 Jazzy · Gazebo Harmonic · Nav2 · SLAM Toolbox</p>
+          <a class="project-source" href="https://github.com/hrishikeshjh/ROS_2_rover_virtualtraining">View source on GitHub ↗</a>
+        </header>
+        <figure>
+          <img src="/projects/gazebo-apartment.png" alt="Gazebo view of the four-room apartment used to test the ROS 2 rover" width="1280" height="720" />
+          <figcaption>The four-room apartment used for mapping and navigation tests in Gazebo.</figcaption>
+        </figure>
+        <section>
+          <h2>Mapping and navigation</h2>
+          <p>The rover drives through a furnished four-room apartment in Gazebo. SLAM Toolbox uses the simulated lidar scans to build an occupancy grid. Nav2 uses the map to plan routes through doorways and adjusts the route when new obstacles appear.</p>
+        </section>
+        <section>
+          <h2>What the benchmark measured</h2>
+          <p>The repository documents a simulated two-lap patrol that reached all 10 goals and three obstacle-avoidance trials that recorded zero collisions. It also documents a wheel collision issue that skewed the map during turns, and the changes to the wheel geometry used to address it. Physical hardware bring-up is planned.</p>
+        </section>
+      </article>
+      <nav aria-labelledby="related-projects">
+        <h2 id="related-projects">More projects</h2>
+        <ul>
+          <li><a href="/projects/knull-zone">Knull Zone</a></li>
+          <li><a href="/projects/microplastic-detection">Microplastic Detection</a></li>
+        </ul>
+      </nav>
+    </main>
+  </body>
+</html>

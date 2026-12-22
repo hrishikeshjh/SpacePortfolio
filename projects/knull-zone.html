@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" data-theme="ice">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Knull Zone | Cave rescue simulation by Hrishikesh Jha</title>
+    <meta name="description" content="Explore SERP-X, a cave rescue simulator that models how a snake robot could navigate tight passages and send telemetry to a rescue team." />
+    <link rel="canonical" href="https://hrishikeshjha.xyz/projects/knull-zone" />
+    <link rel="icon" href="/icon.svg?v=2" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Knull Zone | Cave rescue simulation by Hrishikesh Jha" />
+    <meta property="og:description" content="Explore SERP-X, a cave rescue simulator that models how a snake robot could navigate tight passages and send telemetry to a rescue team." />
+    <meta property="og:url" content="https://hrishikeshjha.xyz/projects/knull-zone" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/projects/projects.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://hrishikeshjha.xyz/projects/knull-zone",
+  "name": "Knull Zone | Cave rescue simulation by Hrishikesh Jha",
+  "description": "Explore SERP-X, a cave rescue simulator that models how a snake robot could navigate tight passages and send telemetry to a rescue team.",
+  "mainEntity": {
+    "@type": "SoftwareSourceCode",
+    "name": "Knull Zone",
+    "codeRepository": "https://github.com/hrishikeshjh/KnullZone"
+  },
+  "isPartOf": {
+    "@type": "ProfilePage",
+    "@id": "https://hrishikeshjha.xyz/",
+    "name": "Hrishikesh Jha | Robotics & AI Portfolio"
+  }
+}
+    </script>
+  </head>
+  <body class="project-page">
+    <header class="project-header">
+      <a href="/">← Hrishikesh Jha’s portfolio</a>
+    </header>
+    <main id="main">
+      <article>
+        <header class="project-intro">
+          <p class="project-topic">Cave rescue simulation</p>
+          <h1>Knull Zone</h1>
+          <p class="project-summary">Explore SERP-X, a cave rescue simulator that models how a snake robot could navigate tight passages and send telemetry to a rescue team.</p>
+          <p class="project-stack">JavaScript · A* pathfinding · ESP32</p>
+          <a class="project-source" href="https://github.com/hrishikeshjh/KnullZone">View source on GitHub ↗</a>
+        </header>
+        <section>
+          <h2>Inside the simulator</h2>
+          <p>The browser dashboard shows a cave cross-section, the robot’s location, and simulated lidar and thermal readings. Its route panel shows the grid that A* searches. Walls, water, and gas pockets raise traversal costs, so a short route can be less desirable than a longer one.</p>
+        </section>
+        <section>
+          <h2>From the dashboard to the robot</h2>
+          <p>The repository includes separate firmware modules for steering, environmental sensing, and an ESP32-CAM video feed. The dashboard uses simulated sensor inputs to demonstrate the rescue workflow. The firmware explores how a physical prototype could collect some of that information.</p>
+        </section>
+      </article>
+      <nav aria-labelledby="related-projects">
+        <h2 id="related-projects">More projects</h2>
+        <ul>
+          <li><a href="/projects/ros-2-rover">ROS 2 Rover</a></li>
+          <li><a href="/projects/microplastic-detection">Microplastic Detection</a></li>
+        </ul>
+      </nav>
+    </main>
+  </body>
+</html>

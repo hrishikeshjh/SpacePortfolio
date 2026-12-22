@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://hrishikeshjha.xyz/</loc></url>
+  <url><loc>https://hrishikeshjha.xyz/projects/knull-zone</loc></url>
+  <url><loc>https://hrishikeshjha.xyz/projects/ros-2-rover</loc></url>
+  <url><loc>https://hrishikeshjha.xyz/projects/microplastic-detection</loc></url>
 </urlset>

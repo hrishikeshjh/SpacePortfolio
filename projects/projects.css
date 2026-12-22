@@ -1,0 +1,60 @@
+body.project-page {
+  padding: 0 clamp(20px, 5vw, 48px) 72px;
+  overflow: auto;
+}
+
+html:has(.project-page) { overflow: auto; }
+
+.project-header,
+.project-page main {
+  max-width: 45rem;
+  margin-inline: auto;
+}
+
+.project-header {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--fg-faint);
+}
+
+.project-page a {
+  color: var(--accent);
+  text-underline-offset: 4px;
+}
+
+.project-page a:focus-visible { outline-offset: 5px; }
+
+.project-intro { padding-top: clamp(36px, 7vw, 76px); }
+
+.project-topic,
+.project-stack,
+.project-header a,
+.project-source {
+  font: 13px/1.7 var(--font-mono);
+}
+
+.project-topic { color: var(--accent); }
+
+.project-page h1 {
+  color: var(--fg-strong);
+  font-size: clamp(38px, 8vw, 76px);
+  line-height: 1.04;
+  margin: 10px 0 20px;
+}
+
+.project-summary {
+  max-width: 56ch;
+  font-size: clamp(18px, 3vw, 22px);
+  line-height: 1.5;
+}
+
+.project-stack {
+  color: var(--fg-dim);
+  margin: 14px 0 20px;
+}
+
+.project-page :is(section, figure, nav) { margin-top: 38px; }
+.project-page h2 { font-size: 24px; line-height: 1.25; margin-bottom: 10px; }
+.project-page section p { max-width: 65ch; line-height: 1.65; }
+.project-page figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.project-page figcaption { color: var(--fg-dim); margin-top: 8px; font-size: 14px; }
+.project-page nav li + li { margin-top: 8px; }

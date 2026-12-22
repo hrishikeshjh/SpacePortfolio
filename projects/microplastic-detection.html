@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" data-theme="ice">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Microplastic Detection | Image classification prototype by Hrishikesh Jha</title>
+    <meta name="description" content="A Flask and TensorFlow prototype that classifies uploaded images as Microplastics or Clean and displays the model scores." />
+    <link rel="canonical" href="https://hrishikeshjha.xyz/projects/microplastic-detection" />
+    <link rel="icon" href="/icon.svg?v=2" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Microplastic Detection | Image classification prototype by Hrishikesh Jha" />
+    <meta property="og:description" content="A Flask and TensorFlow prototype that classifies uploaded images as Microplastics or Clean and displays the model scores." />
+    <meta property="og:url" content="https://hrishikeshjha.xyz/projects/microplastic-detection" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/projects/projects.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://hrishikeshjha.xyz/projects/microplastic-detection",
+  "name": "Microplastic Detection | Image classification prototype by Hrishikesh Jha",
+  "description": "A Flask and TensorFlow prototype that classifies uploaded images as Microplastics or Clean and displays the model scores.",
+  "mainEntity": {
+    "@type": "SoftwareSourceCode",
+    "name": "Microplastic Detection",
+    "codeRepository": "https://github.com/hrishikeshjh/SIH-Microplastics"
+  },
+  "isPartOf": {
+    "@type": "ProfilePage",
+    "@id": "https://hrishikeshjha.xyz/",
+    "name": "Hrishikesh Jha | Robotics & AI Portfolio"
+  }
+}
+    </script>
+  </head>
+  <body class="project-page">
+    <header class="project-header">
+      <a href="/">← Hrishikesh Jha’s portfolio</a>
+    </header>
+    <main id="main">
+      <article>
+        <header class="project-intro">
+          <p class="project-topic">Image classification prototype</p>
+          <h1>Microplastic Detection</h1>
+          <p class="project-summary">A Flask and TensorFlow prototype that classifies uploaded images as Microplastics or Clean and displays the model scores.</p>
+          <p class="project-stack">Python · Flask · TensorFlow</p>
+          <a class="project-source" href="https://github.com/hrishikeshjh/SIH-Microplastics">View source on GitHub ↗</a>
+        </header>
+        <section>
+          <h2>How an image is classified</h2>
+          <p>The Flask app accepts an uploaded image, resizes it to 128 × 128 pixels, and applies VGG16 preprocessing. It passes the resulting array to a saved TensorFlow model and displays the predicted class alongside the scores for both labels.</p>
+        </section>
+        <section>
+          <h2>Reading the result</h2>
+          <p>The scores apply to the uploaded image. Estimating particle counts or concentrations in a water sample would require a separate measurement and validation workflow.</p>
+        </section>
+      </article>
+      <nav aria-labelledby="related-projects">
+        <h2 id="related-projects">More projects</h2>
+        <ul>
+          <li><a href="/projects/knull-zone">Knull Zone</a></li>
+          <li><a href="/projects/ros-2-rover">ROS 2 Rover</a></li>
+        </ul>
+      </nav>
+    </main>
+  </body>
+</html>
