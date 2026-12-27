@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Simtronix">
+  <title>Simtronix</title>
+  <g id="symbol">
+    <path fill="#fa5c08" fill-rule="evenodd" d="M32 1 60 16.5 32 32 4 16.5ZM20 16.5 32 23l12-6.5L32 10z"/>
+    <path fill="#2563eb" d="M3 21 30 36v27l-8-4.5V46l-5-8v-9.2l-4-2.2v12.6l5 8V56L3 48z"/>
+    <path fill="#1748b5" d="M34 36l27-15v27l-15 8v-8.8l5-8V26.6l-4 2.2V38l-5 8v12.5L34 63z"/>
+  </g>
+</svg>

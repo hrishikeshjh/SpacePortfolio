@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" data-theme="ice">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FreeAndroid-TV-OS | Clean Android TV launcher by Hrishikesh Jha</title>
+    <meta name="description" content="A root-free, reversible Android TV and Google TV launcher and setup script suite with a clean dock, cache cleaner, AirPlay 2 receiver, and aerial screensavers." />
+    <link rel="canonical" href="https://hrishikeshjha.xyz/projects/freeandroid-tv-os" />
+    <link rel="icon" href="/icon.svg?v=2" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="FreeAndroid-TV-OS | Clean Android TV launcher by Hrishikesh Jha" />
+    <meta property="og:description" content="A root-free, reversible Android TV and Google TV launcher and setup script suite with a clean dock, cache cleaner, AirPlay 2 receiver, and aerial screensavers." />
+    <meta property="og:url" content="https://hrishikeshjha.xyz/projects/freeandroid-tv-os" />
+    <meta property="og:image" content="https://hrishikeshjha.xyz/projects/freeandroid-screensaver.webp" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/projects/projects.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://hrishikeshjha.xyz/projects/freeandroid-tv-os",
+  "name": "FreeAndroid-TV-OS | Clean Android TV launcher by Hrishikesh Jha",
+  "description": "A root-free, reversible Android TV and Google TV launcher and setup script suite with a clean dock, cache cleaner, AirPlay 2 receiver, and aerial screensavers.",
+  "mainEntity": {
+    "@type": "SoftwareSourceCode",
+    "name": "FreeAndroid-TV-OS",
+    "codeRepository": "https://github.com/hrishikeshjh/FreeAndroid-TV-OS"
+  },
+  "isPartOf": {
+    "@type": "ProfilePage",
+    "@id": "https://hrishikeshjha.xyz/",
+    "name": "Hrishikesh Jha | Robotics & AI Portfolio"
+  }
+}
+    </script>
+  </head>
+  <body class="project-page">
+    <header class="project-header">
+      <a href="/">&larr; Hrishikesh Jha's portfolio</a>
+      <a href="/projects">All projects</a>
+    </header>
+    <main id="main">
+      <article>
+        <header class="project-intro">
+          <p class="project-topic">Embedded Android and ADB automation</p>
+          <h1>FreeAndroid-TV-OS</h1>
+          <p class="project-summary">A root-free, reversible Android TV and Google TV setup suite replacing ad-heavy stock home screens with a clean launcher, AirPlay 2, and aerial screensavers.</p>
+          <p class="project-stack">Java, Android 14 (API 34), ADB shell scripts</p>
+          <a class="project-source" href="https://github.com/hrishikeshjh/FreeAndroid-TV-OS">View source on GitHub &#8599;</a>
+        </header>
+        <figure>
+          <img src="/projects/freeandroid-screensaver.webp" alt="Underwater bait ball aerial screensaver running on Android TV with clock and caption" width="1280" height="720" />
+          <figcaption>4K aerial DreamService screensaver configured to start after 90 seconds of inactivity.</figcaption>
+        </figure>
+        <section>
+          <h2>Launcher and setup flow</h2>
+          <p>The custom launcher renders a five-column dock, pinned favorites, a status bar with a one-click cache cleaner, and dynamic discovery for both Leanback and sideloaded APKs without recommendation feeds or sponsored rows. Numbered shell scripts connect over wireless ADB, back up package states and properties first, disable OEM telemetry only for user 0, install SmartTube, UxPlay-based AirPlay 2, RetroArch, and aerial screensavers, and halve UI animation scales to 0.5x.</p>
+          <dl class="project-specs">
+            <div>
+              <dt>Requirements</dt>
+              <dd>Android TV / Google TV and ADB; no root access</dd>
+            </div>
+            <div>
+              <dt>Safety</dt>
+              <dd>Backups captured first; stock launcher stays enabled until the replacement is installed</dd>
+            </div>
+            <div>
+              <dt>Casting</dt>
+              <dd>Open-source AirPlay 2 / RAOP receiver on port 7000</dd>
+            </div>
+            <div>
+              <dt>Extras</dt>
+              <dd>SmartTube, RetroArch integration, and 0.5x animation tuning</dd>
+            </div>
+          </dl>
+        </section>
+        <section>
+          <h2>Reversibility</h2>
+          <p>Changes apply through standard ADB user-0 package disable commands instead of flashing system partitions or unlocking bootloaders. Because backups are written before debloating starts, every modified setting and disabled package can be restored directly from the saved state.</p>
+        </section>
+      </article>
+      <nav aria-labelledby="related-projects">
+        <h2 id="related-projects">More projects</h2>
+        <ul class="project-list">
+          <li>
+            <a href="/projects/robotics-simulator">Simtronix</a>
+            <p>WebGPU Arduino Uno and ESP32 circuit simulator.</p>
+          </li>
+          <li>
+            <a href="/projects/attention-tracker-oss">AttentionTrackerOSS</a>
+            <p>Vision-based engagement tracking with an ESP32 relay bridge.</p>
+          </li>
+          <li>
+            <a href="/projects/ros-2-rover">ROS 2 Rover</a>
+            <p>Autonomous rover mapping and Nav2 testing in Gazebo.</p>
+          </li>
+          <li>
+            <a href="/projects/knull-zone">Knull Zone</a>
+            <p>Cave rescue simulation and snake robot firmware.</p>
+          </li>
+        </ul>
+      </nav>
+    </main>
+  </body>
+</html>

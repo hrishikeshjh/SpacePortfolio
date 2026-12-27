@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" data-theme="ice">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AttentionTrackerOSS | Engagement tracking platform by Hrishikesh Jha</title>
+    <meta name="description" content="An open-source cognitive engagement tracking platform combining browser-side vision inference, a FastAPI multi-person server, and an ESP32 relay actuation hub." />
+    <link rel="canonical" href="https://hrishikeshjha.xyz/projects/attention-tracker-oss" />
+    <link rel="icon" href="/icon.svg?v=2" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AttentionTrackerOSS | Engagement tracking platform by Hrishikesh Jha" />
+    <meta property="og:description" content="An open-source cognitive engagement tracking platform combining browser-side vision inference, a FastAPI multi-person server, and an ESP32 relay actuation hub." />
+    <meta property="og:url" content="https://hrishikeshjha.xyz/projects/attention-tracker-oss" />
+    <meta property="og:image" content="https://hrishikeshjha.xyz/projects/attention-tracker-dashboard.jpg" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/projects/projects.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://hrishikeshjha.xyz/projects/attention-tracker-oss",
+  "name": "AttentionTrackerOSS | Engagement tracking platform by Hrishikesh Jha",
+  "description": "An open-source cognitive engagement tracking platform combining browser-side vision inference, a FastAPI multi-person server, and an ESP32 relay actuation hub.",
+  "mainEntity": {
+    "@type": "SoftwareSourceCode",
+    "name": "AttentionTrackerOSS",
+    "codeRepository": "https://github.com/hrishikeshjh/AttentionTrackerOSS"
+  },
+  "isPartOf": {
+    "@type": "ProfilePage",
+    "@id": "https://hrishikeshjha.xyz/",
+    "name": "Hrishikesh Jha | Robotics & AI Portfolio"
+  }
+}
+    </script>
+  </head>
+  <body class="project-page">
+    <header class="project-header">
+      <a href="/">&larr; Hrishikesh Jha's portfolio</a>
+      <a href="/projects">All projects</a>
+    </header>
+    <main id="main">
+      <article>
+        <header class="project-intro">
+          <p class="project-topic">Computer vision and cyber-physical systems</p>
+          <h1>AttentionTrackerOSS</h1>
+          <p class="project-summary">An open-source engagement tracking system spanning client-side browser inference, a multi-person FastAPI edge server, and an ESP32 relay actuation bridge.</p>
+          <p class="project-stack">TypeScript, FastAPI, Next.js 15, ESP32</p>
+          <a class="project-source" href="https://github.com/hrishikeshjh/AttentionTrackerOSS">View source on GitHub &#8599;</a>
+        </header>
+        <figure>
+          <img src="/projects/attention-tracker-dashboard.jpg" alt="AttentionTrackerOSS live dashboard during evaluation showing attention score, eye analysis, head pose, and ML feature contributions" width="1280" height="832" />
+          <figcaption>Live dashboard capture from an evaluation session with iHUB Divyasampark (project TIH/RP/20).</figcaption>
+        </figure>
+        <section>
+          <h2>Three runtime layers</h2>
+          <p>The browser app and Chrome MV3 extension run webcam analysis directly on the user's device using face-api.js, ONNX Runtime Web (WASM with optional WebGPU), and MediaPipe Hands Lite, without sending video frames to a GPU server. For classrooms and larger spaces, the FastAPI backend runs YOLOv8-m, YOLOv8-s, YOLOv8-pose, MediaPipe FaceMesh, and ByteTrack across tracked people.</p>
+          <dl class="project-specs">
+            <div>
+              <dt>Browser client</dt>
+              <dd>Next.js 15, face-api.js, ONNX Runtime Web, MediaPipe Hands</dd>
+            </div>
+            <div>
+              <dt>Edge server</dt>
+              <dd>FastAPI, YOLOv8-pose, MediaPipe FaceMesh, ByteTrack</dd>
+            </div>
+            <div>
+              <dt>Hardware hub</dt>
+              <dd>ESP32 firmware driving a 4-channel optocoupled relay module</dd>
+            </div>
+            <div>
+              <dt>License and origin</dt>
+              <dd>MIT license; heritage project TIH/RP/20 (IIT Roorkee NM-ICPS)</dd>
+            </div>
+          </dl>
+        </section>
+        <section>
+          <h2>Hardware feedback loop</h2>
+          <p>The cyber-physical actuation module connects engagement telemetry to an ESP32 microcontroller driving four optocoupled relay channels. That lets the system trigger physical room-level feedback rather than staying limited to a web dashboard. Documentation in the repository covers architecture diagrams, circuit wiring, reproduction steps, and privacy notes.</p>
+        </section>
+      </article>
+      <nav aria-labelledby="related-projects">
+        <h2 id="related-projects">More projects</h2>
+        <ul class="project-list">
+          <li>
+            <a href="/projects/robotics-simulator">Simtronix</a>
+            <p>WebGPU Arduino Uno and ESP32 circuit simulator.</p>
+          </li>
+          <li>
+            <a href="/projects/knull-zone">Knull Zone</a>
+            <p>Cave rescue simulation and snake robot firmware.</p>
+          </li>
+          <li>
+            <a href="/projects/ros-2-rover">ROS 2 Rover</a>
+            <p>Autonomous rover mapping and Nav2 testing in Gazebo.</p>
+          </li>
+          <li>
+            <a href="/projects/microplastic-detection">Microplastic Detection</a>
+            <p>Flask and TensorFlow image classification prototype.</p>
+          </li>
+        </ul>
+      </nav>
+    </main>
+  </body>
+</html>

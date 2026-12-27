@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" data-theme="ice">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simtronix | Robotics and electronics workbench by Hrishikesh Jha</title>
+    <meta name="description" content="A local WebGPU robotics and electronics simulator for Arduino Uno R3 and ESP32 DevKitC V4 with interactive wiring, Arduino CLI checks, and live digital instruments." />
+    <link rel="canonical" href="https://hrishikeshjha.xyz/projects/robotics-simulator" />
+    <link rel="icon" href="/icon.svg?v=2" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Simtronix | Robotics and electronics workbench by Hrishikesh Jha" />
+    <meta property="og:description" content="A local WebGPU robotics and electronics simulator for Arduino Uno R3 and ESP32 DevKitC V4 with interactive wiring, Arduino CLI checks, and live digital instruments." />
+    <meta property="og:url" content="https://hrishikeshjha.xyz/projects/robotics-simulator" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/projects/projects.css" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://hrishikeshjha.xyz/projects/robotics-simulator",
+  "name": "Simtronix | Robotics and electronics workbench by Hrishikesh Jha",
+  "description": "A local WebGPU robotics and electronics simulator for Arduino Uno R3 and ESP32 DevKitC V4 with interactive wiring, Arduino CLI checks, and live digital instruments.",
+  "mainEntity": {
+    "@type": "SoftwareSourceCode",
+    "name": "Robotics_Simulator",
+    "codeRepository": "https://github.com/hrishikeshjh/Robotics_Simulator"
+  },
+  "isPartOf": {
+    "@type": "ProfilePage",
+    "@id": "https://hrishikeshjha.xyz/",
+    "name": "Hrishikesh Jha | Robotics & AI Portfolio"
+  }
+}
+    </script>
+  </head>
+  <body class="project-page">
+    <header class="project-header">
+      <a href="/">&larr; Hrishikesh Jha's portfolio</a>
+      <a href="/projects">All projects</a>
+    </header>
+    <main id="main">
+      <article>
+        <header class="project-intro">
+          <p class="project-topic">Robotics and electronics simulator</p>
+          <div class="project-title-row">
+            <img class="project-mark" src="/projects/sim-cube.svg" alt="" width="44" height="44" />
+            <h1>Simtronix</h1>
+          </div>
+          <p class="project-summary">A local WebGPU workbench for wiring, simulating, and checking Arduino Uno R3 and ESP32 DevKitC V4 circuits before flashing real hardware.</p>
+          <p class="project-stack">TypeScript, WebGPU, AVR8js, Arduino CLI</p>
+          <a class="project-source" href="https://github.com/hrishikeshjh/Robotics_Simulator">View source on GitHub &#8599;</a>
+        </header>
+        <section>
+          <h2>What runs on the bench</h2>
+          <p>Each board keeps its own autosaved circuit and sketch. The simulator requests WebGPU first and falls back to WebGL 2, bundling fonts, starter firmware, the AVR worker, materials, and shaders locally with no remote graphics dependencies. A parts bench covers 42 modules, including HC-SR04 ultrasonic sensors, SG90 servos, DHT22 sensors, LEDs, buttons, and IR line sensors.</p>
+          <dl class="project-specs">
+            <div>
+              <dt>Boards</dt>
+              <dd>Arduino Uno R3 and ESP32 DevKitC V4</dd>
+            </div>
+            <div>
+              <dt>Instruments</dt>
+              <dd>Digital scope, two-point DC meter, CSV trace export</dd>
+            </div>
+            <div>
+              <dt>Wiring</dt>
+              <dd>Socket snapping, cable bending, overlap reduction, undo/redo</dd>
+            </div>
+            <div>
+              <dt>Toolchain</dt>
+              <dd>Sketch verification and pinned library installs via Arduino CLI</dd>
+            </div>
+          </dl>
+        </section>
+        <section>
+          <h2>Timing model and limits</h2>
+          <p>Bare Uno sketches run AVR8js port transitions timestamped by the emulated 16 MHz CPU. Uno projects with attached modules and ESP32 projects use simulated sketch time with modeled PWM periods (1,000 us on ESP32, 1,024 us on Uno D5/D6, and 2,040 us on other Uno pins) and 20 ms servo frames. The digital scope retains up to 16,384 transitions per pin over five seconds. Bus decoding, analog transients, and physical jitter stay outside the model.</p>
+        </section>
+        <section>
+          <h2>Running locally</h2>
+          <p>Install dependencies with Node 24 and <code>npm ci</code>, then launch with <code>npm run dev</code> (or <code>npm run webgpu</code> on Linux with Vulkan). Circuits and sketches stay in the browser on your device, and optional Google or GitHub sign-in works with local Better Auth and SQLite storage.</p>
+        </section>
+      </article>
+      <nav aria-labelledby="related-projects">
+        <h2 id="related-projects">More projects</h2>
+        <ul class="project-list">
+          <li>
+            <a href="/projects/ros-2-rover">ROS 2 Rover</a>
+            <p>Autonomous rover mapping and Nav2 testing in Gazebo.</p>
+          </li>
+          <li>
+            <a href="/projects/knull-zone">Knull Zone</a>
+            <p>Cave rescue simulation and snake robot firmware.</p>
+          </li>
+          <li>
+            <a href="/projects/attention-tracker-oss">AttentionTrackerOSS</a>
+            <p>Vision-based engagement tracking with an ESP32 relay bridge.</p>
+          </li>
+          <li>
+            <a href="/projects/freeandroid-tv-os">FreeAndroid-TV-OS</a>
+            <p>Clean, root-free Android TV launcher and setup scripts.</p>
+          </li>
+        </ul>
+      </nav>
+    </main>
+  </body>
+</html>
